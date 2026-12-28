@@ -1,0 +1,682 @@
+0|ὁ, ἡ, τό|el, la, lo
+1|καί|y, también, incluso
+2|δέ|y, pero (pospuesta)
+3|αὐτός, -ή, -ό|él, ella; mismo|autónomo, automóvil
+4|οὗτος, αὕτη, τοῦτο|este, esta, esto
+5|εἰμί, inf. εἶναι, fut. ἔσομαι, impf. ἦν|ser, estar, haber
+6|τις, τι (gen. τινός)|alguien, algo; un, cierto
+8|οὐ, οὐκ, οὐχ|no
+9|ἐγώ, ἐμοῦ/μου|yo|egoísmo, ególatra
+10|λέγω, fut. ἐρῶ, aor. εἶπον, pf. εἴρηκα|decir|léxico, diálogo
+11|πρός (+gen., dat., ac.)|hacia, junto a, contra|prosélito
+12|ὅτι|que; porque
+13|ὡς|como; cuando; que; para que
+14|φημί, impf. ἔφην (ἔφη «dijo»)|decir, afirmar|profeta, eufemismo
+15|μέν|por un lado (correlativo de δέ)
+16|μή|no (negación de voluntad)
+17|ἐπί (+gen., dat., ac.)|sobre, en, hacia; para|epidermis, epitafio
+18|ἐν (+dat.)|en, dentro de|encéfalo, endémico
+19|σύ, σοῦ/σου|tú
+20|εἰς (+ac.)|a, hacia, hasta dentro de|
+21|ὅς, ἥ, ὅ|que, quien, el cual
+22|ἀλλά|pero, sino
+23|ἄνθρωπος, -ου, ὁ|ser humano, hombre|antropología, filántropo
+24|γάρ|pues, porque (pospuesta)
+25|διά (+gen. a través de; +ac. a causa de)|a través de; por causa de|diámetro, diáfano
+26|ἔχω, fut. ἕξω, aor. ἔσχον, pf. ἔσχηκα|tener; estar (+adv.)|época
+27|δηλόω, fut. δηλώσω|mostrar, demostrar|psicodélico
+28|οὕτως, οὕτω|así, de este modo
+29|πᾶς, πᾶσα, πᾶν (gen. παντός)|todo, cada|panorama, pandemia
+30|λόγος, -ου, ὁ|palabra, razón, relato|lógica, -logía
+31|πολύς, πολλή, πολύ|mucho|polígono, politeísmo
+32|γίγνομαι, fut. γενήσομαι, aor. ἐγενόμην, pf. γέγονα|llegar a ser, nacer, suceder|génesis, genética
+33|ἑαυτοῦ, -ῆς, -οῦ|de sí mismo
+34|εἰ|si
+35|ὁράω, fut. ὄψομαι, aor. εἶδον, pf. ἑώρακα|ver|panorama, óptica
+36|ὑπό (+gen. por; +dat., ac. debajo de)|por; debajo de|hipótesis, hipodérmico
+37|λέων, λέοντος, ὁ|león|Leónidas, camaleón
+38|ἐκ, ἐξ (+gen.)|de, desde dentro de|éxodo, eclipse
+39|μῦθος, -ου, ὁ|relato, fábula|mito, mitología
+40|ἐκεῖνος, -η, -ο|aquel
+41|τε|y (enclítica)
+42|κατά (+gen. contra, bajo; +ac. por, según)|hacia abajo; según|catarata, católico
+43|ποιέω, fut. ποιήσω|hacer|poeta, poema
+44|ἐάν, ἄν, ἤν (+subj.)|si (eventual)
+45|δέω (δεῖ «es necesario»; δέομαι «pedir, necesitar»)|faltar, necesitar
+46|τίς, τί (gen. τίνος)|¿quién?, ¿qué?
+47|ὦ|¡oh! (con vocativo)
+48|ἀνήρ, ἀνδρός, ὁ|hombre, varón|androide, Andrés
+49|λύκος, -ου, ὁ|lobo|licántropo
+50|ἄν|partícula modal (potencial, irreal, eventual)
+51|κύων, κυνός, ὁ, ἡ|perro, perra|cínico, cinología
+52|παρά (+gen. de junto a; +dat. junto a; +ac. a, a lo largo de)|junto a|paralelo, parásito
+53|θεάομαι, fut. θεάσομαι|contemplar, ver|teatro, teoría
+54|ποτέ|una vez, alguna vez
+55|ἀλώπηξ, ἀλώπεκος, ἡ|zorra|alopecia
+56|ὄνος, -ου, ὁ, ἡ|asno, burro|onagro
+57|μετά (+gen. con; +ac. después de)|con; después de|metafísica, método
+58|λαμβάνω, fut. λήψομαι, aor. ἔλαβον, pf. εἴληφα|coger, recibir|epilepsia, silaba
+59|ἄλλος, -η, -ο|otro|alergia, alopatía
+60|βούλομαι, fut. βουλήσομαι|querer
+61|ἔρχομαι, fut. εἶμι, aor. ἦλθον, pf. ἐλήλυθα|ir, venir
+62|εὑρίσκω, fut. εὑρήσω, aor. εὗρον, pf. εὕρηκα|encontrar|eureka, heurística
+63|δύναμαι, fut. δυνήσομαι|poder|dinámico, dinastía
+64|ἕτερος, -α, -ον|otro (de dos)|heterogéneo
+65|μέγας, μεγάλη, μέγα|grande|megáfono, megalito
+66|κακός, -ή, -όν|malo|cacofonía
+67|οὐδείς, οὐδεμία, οὐδέν|nadie, nada, ninguno
+68|οὖν|pues, así pues
+69|μόνος, -η, -ον|solo, único|monólogo, monarca
+70|Ζεύς, Διός, ὁ|Zeus
+71|δή|ciertamente, precisamente
+72|μάλα (μᾶλλον, μάλιστα)|muy (más; sobre todo)
+73|ἤ|o; que (tras comparativo)
+74|θεός, -οῦ, ὁ, ἡ|dios, diosa|teología, ateo
+75|μέλλω, fut. μελλήσω|estar a punto de, ir a
+76|φίλος, -η, -ον|querido; amigo|filosofía, filántropo
+77|περί (+gen. acerca de; +ac. alrededor de)|acerca de, alrededor de|perímetro, periferia
+78|ζῷον, -ου, τό|ser vivo, animal|zoología, zodiaco
+79|δίδωμι, fut. δώσω, aor. ἔδωκα, pf. δέδωκα|dar|dosis, antídoto
+80|φέρω, fut. οἴσω, aor. ἤνεγκα, pf. ἐνήνοχα|llevar, traer|semáforo, periferia
+81|ἀπό (+gen.)|desde, de|apóstol, apogeo
+82|ἀγαθός, -ή, -όν|bueno|Ágata
+83|εἷς, μία, ἕν|uno
+84|ἵστημι, fut. στήσω, aor. ἔστησα/ἔστην, pf. ἕστηκα|poner en pie; estar de pie|estático, sistema
+85|ἐθέλω, θέλω, fut. ἐθελήσω|querer
+86|φεύγω, fut. φεύξομαι, aor. ἔφυγον, pf. πέφευγα|huir|
+87|ἀκούω, fut. ἀκούσομαι, aor. ἤκουσα|oír, escuchar|acústica
+88|παῖς, παιδός, ὁ, ἡ|niño, hijo; esclavo|pedagogía, pediatra
+89|καλός, -ή, -όν|hermoso, bueno|caligrafía, calidoscopio
+90|πρόβατον, -ου, τό|oveja, ganado
+91|ἀλλήλων|unos a otros|paralelo
+92|συλλαμβάνω (aor. συνέλαβον)|apresar, capturar|sílaba
+93|ἐπειδή|cuando, puesto que
+94|μικρός, -ά, -όν|pequeño|microscopio
+95|πῶς|¿cómo?
+96|μηδείς, μηδεμία, μηδέν|nadie, nada (con μή)
+97|συμβαίνω (συνέβη «sucedió»)|suceder, ocurrir
+98|φύσις, -εως, ἡ|naturaleza|física, fisiología
+99|προσέρχομαι (aor. προσῆλθον)|acercarse|prosélito
+100|τοιοῦτος, -αύτη, -οῦτο|tal, de tal clase
+101|πάλιν|de nuevo, hacia atrás|palíndromo
+102|οἶδα, inf. εἰδέναι (pf. con valor de presente)|saber
+103|τυγχάνω, aor. ἔτυχον|alcanzar; resultar (+part.)
+104|εἰσέρχομαι (aor. εἰσῆλθον)|entrar
+105|πονηρός, -ά, -όν|malvado, malo
+106|μῦς, μυός, ὁ|ratón|músculo, miocardio
+107|ποταμός, -οῦ, ὁ|río|hipopótamo, Mesopotamia
+108|ἵνα (+subj./opt.)|para que
+109|ἵππος, -ου, ὁ, ἡ|caballo, yegua|hipódromo, Felipe
+110|ἴδιος, -α, -ον|propio, particular|idioma, idiota
+111|ὅταν (+subj.)|cuando, siempre que
+112|πάσχω, fut. πείσομαι, aor. ἔπαθον, pf. πέπονθα|sufrir, experimentar|patología, simpatía
+113|διώκω, fut. διώξω|perseguir
+114|ὅσος, -η, -ον|cuanto
+115|πρῶτος, -η, -ον|primero|protagonista, prototipo
+116|ὁδός, -οῦ, ἡ|camino|método, éxodo
+117|πρᾶγμα, -ατος, τό|hecho, asunto, cosa|pragmático
+118|τροφή, -ῆς, ἡ|alimento|atrofia, hipertrofia
+119|χείρ, χειρός, ἡ|mano|quirófano, quiromancia
+120|δεσπότης, -ου, ὁ|amo, señor|déspota
+121|πράσσω, πράττω, fut. πράξω|hacer, obrar|práctica, praxis
+122|γῆ, γῆς, ἡ|tierra|geografía, geología
+123|αἰτία, -ας, ἡ|causa, culpa|etiología
+124|νῦν|ahora
+125|γεωργός, -οῦ, ὁ|labrador, campesino|Jorge
+126|μήτηρ, μητρός, ἡ|madre|metrópoli
+127|χράομαι (+dat.), fut. χρήσομαι|usar, servirse de
+128|γυνή, γυναικός, ἡ|mujer|ginecología, misógino
+129|χειμών, -ῶνος, ὁ|invierno, tempestad
+130|τόπος, -ου, ὁ|lugar|tópico, topografía
+131|δοκέω, fut. δόξω (δοκεῖ «parece»)|parecer, creer|dogma, paradoja
+132|ἀφίημι, fut. ἀφήσω, aor. ἀφῆκα|soltar, dejar|aféresis
+133|ἐξέρχομαι (aor. ἐξῆλθον)|salir
+134|πυνθάνομαι, aor. ἐπυθόμην|preguntar, informarse
+135|κίνδυνος, -ου, ὁ|peligro
+136|γιγνώσκω, fut. γνώσομαι, aor. ἔγνων, pf. ἔγνωκα|conocer, decidir|diagnóstico, gnosis
+137|λανθάνω, aor. ἔλαθον|pasar inadvertido; (+part.) sin darse cuenta|letargo
+138|ποιμήν, -ένος, ὁ|pastor
+139|ὅτε|cuando
+140|πρότερος, -α, -ον|anterior, primero (de dos)
+141|πολλάκις|muchas veces
+142|ζητέω, fut. ζητήσω|buscar, intentar
+143|ἐχθρός, -ά, -όν|enemigo, odiado
+144|παρέχω (aor. παρέσχον)|proporcionar, ofrecer
+145|πάρειμι (παρά + εἰμί)|estar presente
+146|ἄγω, fut. ἄξω, aor. ἤγαγον|conducir, llevar|pedagogo, demagogia
+147|ὕδωρ, ὕδατος, τό|agua|hidráulica, hidrógeno
+148|ἐσθίω, fut. ἔδομαι, aor. ἔφαγον|comer|antropófago, esófago
+149|οἰκεῖος, -α, -ον|de casa, propio, familiar|economía
+150|ἀετός, -οῦ, ὁ|águila|
+151|πείθω, fut. πείσω (πείθομαι «obedecer»)|persuadir|
+152|ἀπέρχομαι (aor. ἀπῆλθον)|marcharse
+153|χρόνος, -ου, ὁ|tiempo|cronómetro, crónica
+154|ἀπόλλυμι, fut. ἀπολῶ, aor. ἀπώλεσα|destruir, perder (med. morir)|Apolión
+155|ὅπως|como; para que
+156|ἕκαστος, -η, -ον|cada uno
+157|εὐθύς (adv. εὐθύς)|recto; enseguida
+158|τρέφω, fut. θρέψω, aor. ἔθρεψα|alimentar, criar|atrofia
+159|πειράω / πειράομαι|intentar|pirata, empírico
+160|δύο|dos|díada
+161|λαγώς, -ώ, ὁ (λαγωός)|liebre|lagoftalmos
+162|παραγίγνομαι|llegar, presentarse
+163|βίος, -ου, ὁ|vida|biología, biografía
+164|σῶμα, -ατος, τό|cuerpo|somático, cromosoma
+165|πούς, ποδός, ὁ|pie|podólogo, trípode
+166|θύω, fut. θύσω|sacrificar
+167|ὅστις, ἥτις, ὅ τι|quienquiera que
+168|ὄρνις, ὄρνιθος, ὁ, ἡ|ave, gallina|ornitología
+169|ἐνταῦθα|allí, entonces
+170|ᾄδω (ἀείδω), fut. ᾄσομαι|cantar|oda, melodía
+171|ὑποτυγχάνω|replicar, salir al paso
+172|ζάω, inf. ζῆν|vivir|
+173|ῥᾴδιος, -α, -ον (adv. ῥᾳδίως)|fácil
+174|τοσοῦτος, -αύτη, -οῦτο|tan grande, tanto
+175|τότε|entonces
+176|βοῦς, βοός, ὁ, ἡ|buey, vaca|bucólico, hecatombe
+177|ταῦρος, -ου, ὁ|toro|taurino, Minotauro
+178|ἐρωτάω, fut. ἐρωτήσω, aor. ἠρόμην|preguntar
+179|ἤδη|ya
+180|κατεσθίω (aor. κατέφαγον)|devorar
+181|φαίνω (φαίνομαι «aparecer, parecer»)|mostrar|fenómeno, fantasía
+182|φωνή, -ῆς, ἡ|voz, sonido|teléfono, fonética
+183|πίνω, fut. πίομαι, aor. ἔπιον|beber|simposio
+184|φοβέω (φοβέομαι «temer»)|asustar|fobia
+185|ταχύς, -εῖα, -ύ|rápido|taquicardia, taquígrafo
+186|Ἑρμῆς, -οῦ, ὁ|Hermes|hermético
+187|καιρός, -οῦ, ὁ|momento oportuno, ocasión
+188|ἀναιρέω (aor. ἀνεῖλον)|levantar, matar
+189|κρείσσων, -ον (superl. κράτιστος)|más fuerte, mejor|aristocracia
+190|εἶτα|después, luego
+191|ἡμέρα, -ας, ἡ|día|efímero
+192|παρέρχομαι (aor. παρῆλθον)|pasar de largo
+193|ἀποθνῄσκω, aor. ἀπέθανον, pf. τέθνηκα|morir|eutanasia
+194|αἴρω (ἀείρω), aor. ἦρα|levantar, coger|aorta, meteoro
+195|κρέας, κρέως, τό|carne|páncreas, creosota
+196|ἔλαφος, -ου, ὁ, ἡ|ciervo, cierva
+197|πίθηκος, -ου, ὁ|mono|pitecántropo
+198|ὄφις, -εως, ὁ|serpiente|ofidio
+199|ἐπεί|cuando, puesto que
+200|αἱρέω, aor. εἷλον (med. elegir)|coger|herejía
+201|δένδρον, -ου, τό|árbol|rododendro, dendrita
+202|σφοδρός, -ά, -όν|violento, vehemente
+203|θνῄσκω, aor. ἔθανον|morir|tanatorio
+204|ἔργον, -ου, τό|obra, trabajo|energía, ergonomía
+205|κέρας, κέρατος, τό|cuerno|queratina, rinoceronte
+206|θάλασσα, -ης, ἡ|mar|talasoterapia
+207|διαφθείρω, fut. διαφθερῶ|destruir, corromper
+208|ὑπολαμβάνω (aor. ὑπέλαβον)|suponer, creer; replicar
+209|δίκαιος, -α, -ον|justo
+210|βάτραχος, -ου, ὁ|rana|batracio
+211|νέμω, fut. νεμῶ|repartir; apacentar|nómada, economía
+212|δάκνω, aor. ἔδακον|morder
+213|καταλαμβάνω|apoderarse de, sorprender|catalepsia
+214|θάνατος, -ου, ὁ|muerte|eutanasia
+215|ὄρνεον, -ου, τό|ave
+216|οἰκία, -ας, ἡ|casa|economía
+217|ἔνιοι, -αι, -α|algunos
+218|παραινέω|aconsejar, exhortar|parénesis
+219|χάρις, χάριτος, ἡ|gracia, favor, gratitud|eucaristía, carisma
+220|ἅπας, ἅπασα, ἅπαν|todo entero
+221|ἐπέρχομαι (aor. ἐπῆλθον)|sobrevenir, acercarse
+222|βοάω, fut. βοήσομαι|gritar
+223|παρακαλέω|llamar, rogar, exhortar|Paráclito
+224|ἐμπίπτω (aor. ἐνέπεσον)|caer en, lanzarse sobre
+225|ἔτι|todavía, aún
+226|ἁρπάζω, aor. ἥρπασα|arrebatar, robar|arpía
+227|μέχρι (+gen.)|hasta
+228|ἀλεκτρυών, -όνος, ὁ|gallo
+229|ἰατρός, -οῦ, ὁ|médico|pediatra, psiquiatra
+230|λοιπός, -ή, -όν|restante
+231|πίπτω, fut. πεσοῦμαι, aor. ἔπεσον, pf. πέπτωκα|caer|síntoma
+232|ἀεί|siempre
+233|ἡδύς, -εῖα, -ύ|dulce, agradable|hedonismo
+234|ὥστε|de modo que
+235|σῴζω, fut. σώσω|salvar|soteriología
+236|ὥρα, -ας, ἡ|estación, hora|hora, horóscopo
+237|ὀδούς, ὀδόντος, ὁ|diente|odontólogo
+238|ἐπιστρέφω|volverse, dar la vuelta|estrofa
+239|οἶκος, -ου, ὁ|casa|ecología
+240|ἀπαλλάσσω, ἀπαλλάττω|apartar (med. marcharse, librarse)
+241|ἐλέγχω|refutar, censurar|elenco
+242|μέμφομαι|reprochar
+243|ἐπαγγέλλω (med. prometer)|anunciar
+244|ἀφαιρέω (aor. ἀφεῖλον)|quitar|aféresis
+245|πατήρ, πατρός, ὁ|padre|patriarca
+246|ποίμνη, -ης, ἡ|rebaño
+247|κεφαλή, -ῆς, ἡ|cabeza|encéfalo, acéfalo
+248|λίμνη, -ης, ἡ|laguna, estanque|limnología
+249|ἀληθής, -ές|verdadero
+250|ἄνεμος, -ου, ὁ|viento|anemómetro, anémona
+251|ἕως|hasta que; mientras
+252|μάχομαι, fut. μαχοῦμαι|luchar|tauromaquia
+253|εὔκαιρος, -ον|oportuno
+254|μανθάνω, aor. ἔμαθον|aprender|matemática, polímata
+255|βλέπω, fut. βλέψομαι|mirar, ver
+256|ἐξανίστημι (aor. ἐξανέστην)|levantarse
+257|τίκτω, fut. τέξομαι, aor. ἔτεκον|parir, poner (huevos)
+258|συμφορά, -ᾶς, ἡ|desgracia, suceso
+259|φρόνιμος, -ον|sensato, prudente
+260|πιστεύω|creer, confiar
+261|αἰτέω, fut. αἰτήσω|pedir
+262|περιτυγχάνω (+dat.)|toparse con
+263|νομίζω, fut. νομιῶ|creer, considerar|numismática
+264|κεῖμαι|yacer, estar puesto|cementerio
+265|οἷος, -α, -ον|cual, como
+266|οἴομαι, οἶμαι, aor. ᾠήθην|creer, pensar
+267|ἐπιθυμέω (+gen.)|desear
+268|δυνατός, -ή, -όν|poderoso, posible|dinamita
+269|κομίζω, fut. κομιῶ|llevar; (med.) recibir
+270|ἄρχω, fut. ἄρξω (med. empezar)|mandar, comenzar|monarca, arqueología
+271|νικάω, fut. νικήσω|vencer|Nicolás, Niceto
+272|ὅμοιος, -α, -ον|semejante|homeopatía
+273|ψυχή, -ῆς, ἡ|alma, vida|psicología
+274|πόνος, -ου, ὁ|esfuerzo, fatiga|geoponía
+275|μισθός, -οῦ, ὁ|salario, paga
+276|διδάσκω, fut. διδάξω|enseñar|didáctica
+277|κόραξ, κόρακος, ὁ|cuervo
+278|βάλλω, fut. βαλῶ, aor. ἔβαλον|lanzar, arrojar|balística, parábola
+279|δεινός, -ή, -όν|terrible; hábil|dinosaurio
+280|φιλία, -ας, ἡ|amistad|filantropía
+281|αἰτιάομαι|acusar, culpar
+282|στόμα, -ατος, τό|boca|estomatólogo, estoma
+283|μύρμηξ, -ηκος, ὁ|hormiga|mirmecología
+284|πτερόν, -οῦ, τό|pluma, ala|helicóptero, pterodáctilo
+285|ἀδύνατος, -ον|incapaz, imposible
+286|λιμώττω, λιμώσσω|tener hambre|bulimia
+287|κράζω, pf. κέκραγα|graznar, chillar
+288|βαδίζω|caminar
+289|ὕστερον (adv.)|después, más tarde
+290|βλάπτω, fut. βλάψω|dañar
+291|ἐρίζω|disputar|erístico
+292|κοιμάω (med. dormir)|adormecer|cementerio
+293|σεαυτοῦ, -ῆς|de ti mismo
+294|λυπέω|afligir
+295|ὅλος, -η, -ον|entero|holocausto, católico
+296|δειλός, -ή, -όν|cobarde
+297|θέρος, -ους, τό|verano
+298|γέρων, -οντος, ὁ|anciano|gerontología, geriatría
+299|τέττιξ, -ιγος, ὁ|cigarra
+300|ξύλον, -ου, τό|madera, leño|xilófono, xilografía
+301|ἀποβάλλω|arrojar, perder
+302|παίω, fut. παίσω|golpear
+303|γελάω, fut. γελάσομαι|reír
+304|συντίθημι|juntar, componer|síntesis
+305|καθίημι (aor. καθῆκα)|hacer bajar, meter|catéter
+306|ὄνυξ, ὄνυχος, ὁ|uña, garra|ónice
+307|ἀλλότριος, -α, -ον|ajeno
+308|ἐφικνέομαι (+gen.), aor. ἐφικόμην|alcanzar
+309|κρύπτω, fut. κρύψω|ocultar|cripta, críptico
+310|κρατέω (+gen.)|dominar, vencer|democracia
+311|ἐπιχειρέω (+dat.)|intentar, emprender
+312|γαλῆ, -ῆς, ἡ|comadreja
+313|περισσός, περιττός, -ή, -όν|sobrante, excesivo|perisodáctilo
+314|οὐκέτι|ya no
+315|περιπίπτω|caer en, toparse con|peripecia
+316|ἑκάτερος, -α, -ον|cada uno de los dos
+317|ῥίπτω, fut. ῥίψω|arrojar
+318|κατέχω|retener, dominar
+319|ἱμάτιον, -ου, τό|manto, vestido
+320|καθίζω|sentarse, posarse|
+321|ὁρμάω|lanzarse|hormona
+322|κάλαμος, -ου, ὁ|caña|cálamo
+323|καταθοινάομαι|darse un festín, devorar
+324|λεπτός, -ή, -όν|delgado, fino|leptón
+325|καταπίπτω (aor. κατέπεσον)|caer
+326|ᾠόν, -οῦ, τό|huevo|oocito
+327|ὀρχέομαι|danzar|orquesta
+328|σφόδρα|muy, violentamente
+329|φρέαρ, φρέατος, τό|pozo|freático
+330|ἐκεῖ|allí
+331|ἀποδίδωμι|devolver, pagar|apódosis
+332|περιέρχομαι (περίειμι)|dar vueltas
+333|νοῦς, νοῦ, ὁ (νόος)|mente, inteligencia|noúmeno, paranoia
+334|ἐσθής, ἐσθῆτος, ἡ|vestido
+335|δυστυχέω|ser desgraciado
+336|ἀπολύω|soltar, liberar
+337|καρπός, -οῦ, ὁ|fruto|carpelo, pericarpio
+338|κριθή, -ῆς, ἡ|cebada
+339|κτάομαι (pf. κέκτημαι «poseer»)|adquirir
+340|εὐεργέτης, -ου, ὁ|bienhechor
+341|ἐγγύς (+gen.)|cerca
+342|μέτριος, -α, -ον|moderado|métrica
+343|μηκέτι|ya no (con μή)
+344|ἄμπελος, -ου, ἡ|viña, vid|ampelografía
+345|κυνηγός, -οῦ, ὁ|cazador|cinegético
+346|πλούσιος, -α, -ον|rico|plutocracia
+347|συνέχω|retener, oprimir
+348|χρυσίον, -ου, τό|oro, dinero|
+349|ἀποπνίγω|ahogar
+350|τέρπω (med. disfrutar)|deleitar|Terpsícore
+351|χρυσοῦς, -ῆ, -οῦν (χρύσεος)|de oro|crisálida, crisantemo
+352|λύω, fut. λύσω|desatar, soltar|análisis
+353|δύναμις, -εως, ἡ|fuerza, poder|dinamo
+354|ἀφικνέομαι, aor. ἀφικόμην|llegar
+355|σκιά, -ᾶς, ἡ|sombra|esciografía
+356|ἰσχύς, -ύος, ἡ|fuerza
+357|περιστερά, -ᾶς, ἡ|paloma
+358|ὀστοῦν, -οῦ, τό (ὀστέον)|hueso|osteoporosis
+359|κατέρχομαι (aor. κατῆλθον)|bajar
+360|ἀγρός, -οῦ, ὁ|campo|agronomía
+361|πέτρα, -ας, ἡ|roca|petróleo, Pedro
+362|κινδυνεύω|correr peligro
+363|δρῦς, δρυός, ἡ|encina, roble|dríade, druida
+364|ἐγείρω, pf. ἐγρήγορα «estar despierto»|despertar|Gregorio
+365|ἀποτίθημι|quitarse, dejar en el suelo|apoteca (botica)
+366|τελευταῖος, -α, -ον|último
+367|παρίστημι|poner al lado; presentar, probar
+368|θησαυρός, -οῦ, ὁ|tesoro|tesauro
+369|ἐπιθυμία, -ας, ἡ|deseo
+370|ἀρκέω (med. + dat. contentarse)|bastar
+371|σῖτος, -ου, ὁ|trigo, alimento|parásito
+372|πλεονεξία, -ας, ἡ|codicia
+373|ἐξαιρέω (aor. ἐξεῖλον)|sacar
+374|δρόμος, -ου, ὁ|carrera|hipódromo, dromedario
+375|στρατηγός, -οῦ, ὁ|general|estrategia
+376|ξένος, -η, -ον|extraño, extranjero; huésped|xenofobia
+377|οὐρανός, -οῦ, ὁ|cielo|urano, uranografía
+378|ἀποκρίνομαι|responder
+379|ἄστυ, -εως, τό|ciudad
+380|εὐτελής, -ές|barato, humilde
+381|ἀναφέρω (aor. ἀνήνεγκα)|subir, llevar arriba|anáfora
+382|προστρέχω|correr hacia
+383|ἑσπέρα, -ας, ἡ|tarde, anochecer|Hespérides
+384|διόπερ|por lo cual
+385|βοηθέω (+dat.)|socorrer
+386|γλῶσσα, -ης, ἡ|lengua|glosario, políglota
+387|νίκη, -ης, ἡ|victoria|Berenice
+388|διασῴζω|salvar
+389|διαβαίνω|atravesar|diabetes
+390|πένης, -ητος|pobre
+391|κοινός, -ή, -όν|común|cenobio, epiceno
+392|ἀμφότεροι, -αι, -α|ambos|anfibio
+393|κτείνω, fut. κτενῶ, aor. ἔκτεινα|matar
+394|πλεονέκτης, -ου, ὁ|codicioso
+395|στερέω (+gen.)|privar de
+396|βαστάζω|cargar, llevar
+397|πεῖρα, -ας, ἡ|prueba, experiencia|empírico, pirata
+398|ὁδοιπόρος, -ου, ὁ|caminante
+399|κόπος, -ου, ὁ|cansancio, fatiga
+400|ἐπικαλέω|invocar, llamar|epíclesis
+401|πως|de algún modo
+402|πηγή, -ῆς, ἡ|fuente, manantial
+403|τρέχω, fut. δραμοῦμαι, aor. ἔδραμον|correr|hipódromo
+404|χελώνη, -ης, ἡ|tortuga|quelonio
+405|ἀληθεύω|decir la verdad
+406|ἀσθενής, -ές|débil|astenia
+407|γαστήρ, γαστρός, ἡ|vientre, estómago|gástrico, gastronomía
+408|ἀμελέω (+gen.)|descuidar
+409|συντρίβω|hacer pedazos
+410|ψεύδω (med. mentir)|engañar|pseudónimo
+411|καταγελάω (+gen.)|burlarse de
+412|ὀδύρομαι|lamentarse
+413|περιγίγνομαι (+gen.)|hacerse con, superar
+414|ἡδύνω|endulzar, agradar|
+415|δορά, -ᾶς, ἡ|piel (arrancada)|epidermis
+416|ἐργαστήριον, -ου, τό|taller
+417|ἐπαίρω|levantar; (pas.) ensoberbecerse
+418|κινέω|mover|cine, cinética
+419|σείω|sacudir, agitar|seísmo
+420|κόπτω, fut. κόψω|cortar, golpear|apócope, síncope
+421|ἐθίζω|acostumbrar|ética
+422|φυγή, -ῆς, ἡ|huida|
+423|ῥόπαλον, -ου, τό|garrote
+424|ἀνθίστημι (med. + dat. resistir)|oponer
+425|ἰξευτής, -οῦ, ὁ|pajarero (caza con liga)
+426|ποίμνιον, -ου, τό|rebaño
+427|κρημνός, -οῦ, ὁ|precipicio
+428|μιμέομαι|imitar|mímica, mimetismo
+429|πρέπω (πρέπει «conviene»)|convenir
+430|ἄδεια, -ας, ἡ|impunidad, seguridad
+431|ῥεῦμα, -ατος, τό|corriente|reuma
+432|αὐλέω|tocar la flauta|hidráulico
+433|προσδοκάω|esperar
+434|στένω|gemir
+435|που|en algún sitio; quizá
+436|αἷμα, -ατος, τό|sangre|hemorragia, anemia
+437|βασιλεύω (+gen.)|reinar|basílica
+438|ἀνόητος, -ον|insensato
+439|ἀλγέω|sentir dolor|analgésico, neuralgia
+440|παρατίθημι|poner al lado, servir|paréntesis
+441|ἀμείβω|cambiar; responder|ameba
+442|πρόσω, πόρρω|adelante, lejos
+443|ἔθος, ἔθους, τό|costumbre|ética
+444|ἀλαζονεύομαι|fanfarronear
+445|ἀντέχω (+πρός, +dat.)|resistir
+446|παιδίον, -ου, τό|niño pequeño|pediatría
+447|ἀρουραῖος, -α, -ον|del campo
+448|λαλέω|hablar, charlar|ecolalia, glosolalia
+449|ἐπιτρέχω|acudir corriendo
+450|τηνικαῦτα|en aquel momento
+451|δίς|dos veces
+452|πέτομαι (ἵπταμαι)|volar
+453|τρεῖς, τρία|tres|trípode
+454|κατακρημνίζω|despeñar
+455|αὐτίκα|al instante
+456|ἀμοιβή, -ῆς, ἡ|recompensa
+457|ἀλόγιστος, -ον|irreflexivo
+458|ἀπελαύνω|expulsar
+459|ἔνδον|dentro|endógeno
+460|παραβάλλω|echar al lado|parábola
+461|πάντως|del todo, sin duda
+462|αἱρετός, -ή, -όν|preferible, elegible
+463|δειλία, -ας, ἡ|cobardía
+464|στεναγμός, -οῦ, ὁ|gemido
+465|διέρχομαι|atravesar
+466|ὀλισθάνω, aor. ὤλισθον / ὠλίσθησα|resbalar
+467|ἀποβλέπω|mirar fijamente
+468|ῥέω|fluir|reología, catarro
+469|ἰδού|¡mira!, he aquí
+470|ἐλπίζω|esperar
+471|προθεσμία, -ας, ἡ|plazo fijado
+472|περιαιρέω|quitar de alrededor, arrancar
+473|περισῴζω|salvar
+474|ψῦχος, -ους, τό|frío|psicrómetro
+475|πλοῦτος, -ου, ὁ|riqueza|plutocracia
+476|Ἥλιος, -ου, ὁ|el Sol|heliocéntrico, helio
+477|ἐπίκειμαι|estar encima; acosar
+478|καῦμα, -ατος, τό|calor ardiente|cáustico, calma
+479|φιλονικία, -ας, ἡ|rivalidad, porfía
+480|Θάνατος, -ου, ὁ|la Muerte|tanatorio
+481|ἅλς, ἁλός, ὁ|sal|halógeno
+482|κατορύσσω (pf. κατορώρυγμαι)|enterrar
+483|γράφω, fut. γράψω|escribir, pintar|gráfico, grafito
+484|διότι|porque
+485|πάνυ|muy, del todo
+486|μεταβολή, -ῆς, ἡ|cambio|metabolismo
+487|γυμνός, -ή, -όν|desnudo|gimnasio
+488|ἐπαινέω, fut. ἐπαινέσομαι|alabar
+489|καταπίνω (aor. κατέπιον)|tragar
+490|παρατυγχάνω|hallarse presente
+491|ἀσθένεια, -ας, ἡ|debilidad|astenia
+492|προτιμάω|preferir
+493|ἐπίνοια, -ας, ἡ|ocurrencia, ardid
+494|ὕψος, -ους, τό|altura|hipsómetro
+495|ἀδεής, -ές (adv. ἀδεῶς)|sin miedo
+496|προσλαμβάνω|tomar además
+497|πήρα, -ας, ἡ|alforja
+498|διψάω|tener sed|dipsomanía
+499|κέρκος, -ου, ἡ|cola
+500|τράπεζα, -ης, ἡ|mesa|trapecio
+501|ὄφελος, τό|provecho
+502|προσκρούω|golpear contra
+503|ἐπισκοπέω|observar|obispo, episcopal
+504|ἰάομαι|curar|psiquiatra
+505|Βορέας, -ου, ὁ|Bóreas (viento del norte)|boreal
+506|φορτίον, -ου, τό|carga
+507|καταλύω|disolver; acabar|catálisis
+508|γεωργία, -ας, ἡ|agricultura|geórgicas
+509|προσκαλέω|llamar a sí
+510|φρονέω|pensar, ser sensato|frenesí
+511|ταλαίπωρος, -ον|desdichado
+512|βίαιος, -α, -ον|violento
+513|διαμένω|permanecer
+514|ἔμπροσθεν|delante
+515|μεταλαμβάνω|participar de
+516|ἐξαιτέω|reclamar
+517|ὄπισθεν|detrás|opistodomo
+518|σπόγγος, -ου, ὁ|esponja|
+519|ῥοῖζος, -ου, ὁ|zumbido, ímpetu
+520|παραλαμβάνω|tomar consigo, recibir
+521|μετριότης, -ητος, ἡ|moderación
+522|κάλως, κάλω, ὁ|cuerda, cable
+523|βότρυς, -υος, ὁ|racimo de uvas|botritis
+524|κρεμάννυμι|colgar|cremallera
+525|καθυβρίζω|insultar
+526|ἀπερίσκεπτος, -ον|irreflexivo
+527|ἔνειμι|estar dentro
+528|διερευνάω|registrar, examinar
+529|πρόσωπον, -ου, τό|rostro, máscara|prosopopeya
+530|βρέχω|mojar
+531|προσάπτω|atar, atribuir
+532|ὧδε|aquí, así
+533|συνάγω|reunir|sinagoga
+534|περιλείχω|lamer
+535|ἀνασπάω|absorber, tirar hacia arriba
+536|ἀστήρ, -έρος, ὁ|estrella|astronomía, asterisco
+537|ἐπιτελέω|llevar a cabo
+538|βάθος, -ους, τό|profundidad|batiscafo
+539|ἀπονέμω|asignar, conceder
+540|καταπονέω|agobiar
+541|ὑπονοέω|sospechar
+542|σκάπτω, fut. σκάψω|cavar
+543|ἁθρόος, -α, -ον|de golpe, todo junto
+544|ὁμόνοια, -ας, ἡ|concordia
+545|χήρα, -ας, ἡ|viuda
+546|ἅπαξ|una sola vez
+547|εὐεργεσία, -ας, ἡ|buena obra, favor
+548|δίψος, -ους, τό|sed|dipsomanía
+549|εὐφραίνω|alegrar
+550|στρατιώτης, -ου, ὁ|soldado|estratiota
+551|ἐκριζόω|arrancar de raíz|rizoma
+552|φάρυγξ, -υγγος, ὁ, ἡ|garganta|faringe
+553|σκύμνος, -ου, ὁ|cachorro
+554|διεγείρω|despertar, levantar
+555|θήγω|afilar
+556|ἀστικός, -ή, -όν|de la ciudad
+557|κυνάριον, -ου, τό|perrito
+558|ἀποδύω (med. desnudarse)|desvestir
+559|παράδοξος, -ον|sorprendente|paradoja
+560|λουτρόν, -οῦ, τό|baño|
+561|δειλιάω|acobardarse
+562|εὔκολος, -ον|fácil
+563|ὑβρίζω|insultar, ultrajar
+564|προσπίπτω|caer sobre
+565|ἔνδοξος, -ον|ilustre
+566|δυστυχία, -ας, ἡ|desgracia
+567|ἐγκέφαλος, -ου, ὁ|cerebro|encéfalo
+568|μεγαλοπρεπής, -ές|magnífico
+569|ἀληθινός, -ή, -όν|auténtico
+570|παντελής, -ές (adv. παντελῶς)|completo
+571|ἑκάστοτε|cada vez
+572|προάστειον, -ου, τό|arrabal
+573|παραδίδωμι|entregar, ceder
+574|βιάζω (med. forzar)|forzar
+575|τρυφή, -ῆς, ἡ|lujo, molicie
+576|ὄγκος, -ου, ὁ|masa, bulto|oncología
+577|χαλκεύς, -έως, ὁ|herrero|calcografía
+578|ῥίνη, -ης, ἡ|lima
+579|φιλόζωος, -ον|apegado a la vida
+580|ὑποτάσσω|someter|hipotaxis
+581|πολλαπλασίων, -ον|muchas veces mayor
+582|ἀναδίδωμι|producir
+583|κάματος, -ου, ὁ|trabajo, fatiga
+584|ἀβλαβής, -ές|ileso
+585|κλών, κλωνός, ὁ|rama|clon
+586|ὄλεθρος, -ου, ὁ|ruina, perdición
+587|προέχω|aventajar
+588|σχολάζω|tener tiempo libre|escuela, escolar
+589|εὐμεγέθης, -ες|bien grande
+590|ψύχω|refrescar, secar al aire|psicrómetro
+591|ὑπακούω|obedecer
+592|σύνοιδα (pf.)|ser consciente
+593|παρασύρω|arrastrar
+594|δυστύχημα, -ατος, τό|desventura
+595|σῶς, σᾶ, σῶν|sano y salvo
+596|δέησις, -εως, ἡ|súplica
+597|ξενία, -ας, ἡ|hospitalidad
+598|ἐνοικέω|habitar
+599|πλουτέω|ser rico
+600|ἑκών, ἑκοῦσα, ἑκόν|voluntariamente
+601|μονόω|dejar solo, aislar
+602|κοῦφος, -η, -ον|ligero
+603|ἀγρότης, -ου, ὁ|campesino
+604|πίναξ, -ακος, ὁ|tabla, cuadro|pinacoteca
+605|πλεονεκτέω|querer tener más
+606|μουσικός, -ή, -όν|musical|música
+607|ὑπνώδης, -ες|soñoliento|hipnosis
+608|φυσικός, -ή, -όν|natural|físico
+609|ἀναδενδράς, -άδος, ἡ|parra trepadora
+610|ὄμφαξ, -ακος, ἡ|uva verde, agraz
+611|ἐγκάθειρκτος, -ον|encerrado
+612|ἀτυχία, -ας, ἡ|mala suerte
+613|δυσπραγία, -ας, ἡ|adversidad
+614|ἐξουθενέω|despreciar
+615|πλάστης, -ου, ὁ|modelador, escultor|plástico
+616|τραγῳδός, -οῦ, ὁ|actor trágico|tragedia
+617|ἀστρολόγος, -ου, ὁ|astrónomo, astrólogo|astrología
+618|ἐκδύω|desnudar
+619|ἀποκάμνω|rendirse de cansancio
+620|προσλάμπω|brillar sobre|lámpara
+621|ἐπιτείνω|intensificar
+622|ἀλέα, -ας, ἡ|calor
+623|ἀνυτικός, -ή, -όν|eficaz
+624|ἐκτρίβω|desgastar frotando
+625|σίδηρος, -ου, ὁ|hierro|siderurgia
+626|καταβλάπτω|perjudicar
+627|ὑπέξειμι|irse, retirarse
+628|ἀποβίωσις, -εως, ἡ|fallecimiento
+629|κατασκάπτω|cavar a fondo
+630|πιμελής, -ές (κιμελής)|gordo, cebado
+631|ὑποπίπτω|inclinarse ante, ceder
+632|κοιλία, -ας, ἡ|vientre|celíaco
+633|στράτευμα, -ατος, τό|ejército|estrategia
+634|καταγιγνώσκω (+gen.)|condenar, reprochar
+635|ποδοψοφία, -ας, ἡ|ruido de pisadas
+636|παραμύθιον, -ου, τό|consuelo
+637|περιτρώγω|roer alrededor
+638|ἐνδεής, -ές (+gen.)|necesitado de
+639|ἐρῳδιός, -οῦ, ὁ|garza
+640|ἐκσπάω|sacar de un tirón|espasmo
+641|ὁμολογέω|acordar|homologar
+642|προσαδικέω|añadir un daño
+645|πιστόω|dar garantías; (med.) fiarse
+647|εὔπορος, -ον|acomodado, con recursos
+648|ἀνακόπτω|rechazar, cortar
+649|τοσαυτάκις|tantas veces
+650|ὄψον, -ου, τό|manjar, companaje
+651|ὁσάκις|cuantas veces
+652|ἐκτήκω|derretir
+653|ἐμφορτίζω|cargar
+655|ἐλαφρός, -ά, -όν|ligero
+656|ἐπενδύω|ponerse encima
+657|πνέω, fut. πνεύσομαι|soplar|neumático, apnea
+658|ἰδιώτης, -ου, ὁ|particular, hombre corriente|idiota
+660|ἀνοίκειος, -ον|impropio
+661|ἀπληστία, -ας, ἡ|avidez insaciable
+662|διαφθορά, -ᾶς, ἡ|destrucción
+663|δεῦτε|¡venid!
+664|ψεύστης, -ου, ὁ|mentiroso
+665|κρατήρ, -ῆρος, ὁ|crátera, vasija|cráter
+666|ἐντινάσσω|sacudirse contra
+667|περικλάω|quebrar
+668|γέμω (+gen.)|estar lleno de
+669|ἀκριβής, -ές (adv. ἀκριβῶς)|exacto
+671|σύνεγγυς|muy cercano
+672|αἱμύλος, -η, -ον|lisonjero
+673|διαχωρίζω|separar
+675|χαλκεύω|trabajar el metal, forjar
+676|ἐπιρρίπτω|echar (a alguien)
+677|ὄκνος, -ου, ὁ|pereza
+678|ἄκμων, -ονος, ὁ (ἀκμόνιον, τό)|yunque|
+679|ἐπανακλίνω|recostar
+680|κράββατος, -ου, ὁ|camastro
+681|ἀργώδης, -ες|holgazán|argón
+682|πρόσκειμαι|insistir
+683|παρακούω|desoír
+684|ὀξύτης, -ητος, ἡ|agudeza, rapidez|oxígeno
+685|ὠκύτης, -ητος, ἡ|velocidad
+686|βραδυτής, -ῆτος, ἡ|lentitud|bradicardia
+687|διαλείπω|dejar intervalo, cesar
+688|παρατρέχω (aor. παρέδραμον)|adelantar corriendo
+689|βραβεῖον, -ου, τό|premio

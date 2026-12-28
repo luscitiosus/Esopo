@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<!-- Hadrianus Muratellensis me fecit · Código: CC BY-NC-SA 4.0 · Texto: Halm (Teubner, 1872), First1KGreek (CC BY-SA 4.0) · Lemas: GLAUx (CC BY-SA 4.0) -->
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Esopo: leer y aprender griego</title>
+<style>
+/*FONT*/
+:root{--bg:#faf7f0;--card:#fff;--ink:#221f1a;--mute:#6d665a;--acc:#7a3b12;--line:#e2dacb;--ok:#2d6a3e;--no:#a3302a}
+@media(prefers-color-scheme:dark){:root{--bg:#17150f;--card:#221f18;--ink:#ece6da;--mute:#a69e8e;--acc:#e0a272;--line:#3a352b;--ok:#7fc795;--no:#f08b84}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,sans-serif}
+header,main{max-width:760px;margin:auto;padding:0 16px}header{padding-top:14px}main{padding-bottom:45vh}
+h1{font-size:1.35rem;margin:0 0 8px}h2{font-size:1.15rem}h3{font-size:1rem}
+nav{display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:10px}
+button,select,input{max-width:100%;min-width:0;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:9px;padding:8px 13px}
+button{cursor:pointer}button.on,button.pri{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+button.ok{border-color:var(--ok);outline:2px solid var(--ok)}button.no{border-color:var(--no);outline:2px solid var(--no)}
+.g{font-family:Porson,"GFS Porson",serif;font-size:1.3em}
+.card{overflow-wrap:anywhere;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:14px 0}
+.mute{color:var(--mute);font-size:.9rem}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.list button{display:block;width:100%;text-align:left;margin:8px 0}
+.text{font-family:Porson,serif;font-size:1.45rem;line-height:1.9}.text.tl{line-height:1.3}
+.w{cursor:pointer;border-radius:4px}.w.new{border-bottom:2px dotted var(--acc)}.w.sel{background:var(--acc);color:var(--bg)}
+.tl .w{display:inline-block;text-align:center;vertical-align:top;margin-bottom:8px}
+.tl .w small{display:block;font:0.75rem system-ui;color:var(--mute)}.tl .w.sel small{color:var(--bg)}
+#pop{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:2px solid var(--acc);padding:12px 16px;max-height:44vh;overflow:auto;display:none}
+#pop>div{max-width:730px;margin:auto}
+label{display:block;width:100%}input[type=file]{width:100%}
+.big{font-size:2.3rem;text-align:center;margin:18px 0}.opts button{display:block;width:100%;margin:8px 0;text-align:left}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top}
+.bar{height:8px;background:var(--line);border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ok)}
+@media print{header,nav,#pop,.noprint{display:none!important}body{background:#fff;color:#000;font:11pt "Times New Roman",serif}main{padding:0;max-width:none}.card{border:0;padding:0}}
+</style></head><body>
+<header><h1>Esopo · <span class="g">Αἰσώπου μῦθοι</span></h1><nav id="nav"></nav></header>
+<main id="m"></main><div id="pop"><div></div></div>
+<script>
+const D=/*DATA*/null,W=D.w,FB=D.f,M=document.getElementById('m'),POP=document.getElementById('pop');
+const KEY='esopo-v1';let S={c:{},done:{},opt:{tl:false}};
+try{S=Object.assign(S,JSON.parse(localStorage.getItem(KEY))||{})}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const h=(t,a={},...c)=>{const e=document.createElement(t);for(const k in a){if(k.startsWith('on'))e[k]=a[k];else if(a[k]!=null&&a[k]!==false)e.setAttribute(k,a[k])}e.append(...c.flat().filter(x=>x!=null&&x!==false));return e};
+const gr=s=>h('span',{class:'g',lang:'grc'},s);
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+/* transliteración erasmiana con la sílaba tónica marcada */
+const TR={α:'a',β:'b',γ:'g',δ:'d',ε:'e',ζ:'z',η:'ē',θ:'th',ι:'i',κ:'k',λ:'l',μ:'m',ν:'n',ξ:'x',ο:'o',π:'p',ρ:'r',σ:'s',ς:'s',τ:'t',υ:'y',φ:'ph',χ:'ch',ψ:'ps',ω:'ō'};
+function translit(s){const u=[];for(const ch of s.normalize('NFD')){const l=ch.toLowerCase();if(TR[l])u.push({l,m:''});else if(/[\u0300-\u036f]/.test(ch)&&u.length)u[u.length-1].m+=ch;else u.push({l:ch,m:'',raw:1})}
+ let out='';for(let i=0;i<u.length;i++){const c=u[i],p=u[i-1],n=u[i+1];if(c.raw){out+=c.l;continue}let t=TR[c.l];
+  if(c.l==='γ'&&n&&'γκξχ'.includes(n.l))t='n';
+  if(c.l==='υ'&&((p&&'αεοηω'.includes(p.l)&&!c.m.includes('\u0308'))||(n&&n.l==='ι')))t='u';
+  const rough=c.m.includes('\u0314')||(n&&'αεηου'.includes(c.l)&&'ιυ'.includes(n.l)&&n.m.includes('\u0314'));
+  const second=p&&'ιυ'.includes(c.l)&&'αεηουυ'.includes(p.l)&&c.m.includes('\u0314');
+  if(/[\u0301\u0300\u0342]/.test(c.m))t=t[0]+'\u0301'+t.slice(1);
+  if(rough&&!second)t=c.l==='ρ'?'rh':'h'+t;
+  out+=t+(c.m.includes('\u0345')?'i':'')}
+ return out.normalize('NFC')}
+/* análisis morfológico (AGDT) */
+const POS={n:'sustantivo',v:'verbo',a:'adjetivo',d:'adverbio',l:'artículo',g:'partícula',b:'conjunción',c:'conjunción',r:'preposición',p:'pronombre',m:'numeral',i:'interjección'};
+function morph(t){if(!t)return'';const x=(i,o)=>o[t[i]],r=[POS[t[0]]];
+ r.push(x(3,{p:'presente',i:'imperfecto',r:'perfecto',l:'pluscuamperfecto',t:'futuro perfecto',f:'futuro',a:'aoristo'}),x(4,{i:'indicativo',s:'subjuntivo',o:'optativo',n:'infinitivo',m:'imperativo',p:'participio'}),x(5,{a:'voz activa',m:'voz media',p:'voz pasiva',e:'voz media o pasiva'}),x(1,{1:'1.ª persona',2:'2.ª persona',3:'3.ª persona'}),x(7,{n:'nominativo',g:'genitivo',d:'dativo',a:'acusativo',v:'vocativo'}),x(6,{m:'masculino',f:'femenino',n:'neutro'}),x(2,{s:'singular',p:'plural',d:'dual'}),x(8,{c:'comparativo',s:'superlativo'}));
+ return r.filter(Boolean).join(' · ')}
+/* repaso espaciado: cajas de Leitner */
+const DAYS=[0,1,2,4,8,16,32],DAY=864e5;
+const today=()=>{const d=new Date();d.setHours(0,0,0,0);return+d};
+function grade(i,good){const c=S.c[i]||{b:0};c.b=good?Math.min(c.b+1,6):1;c.d=today()+(good?DAYS[c.b]*DAY:0);S.c[i]=c;save()}
+const known=i=>(S.c[i]?.b||0)>=3;
+const pct=ids=>ids.length?Math.round(100*ids.filter(known).length/ids.length):0;
+const fableIds=f=>[...new Set(f.p.flatMap(p=>p[0].map(x=>x[2])))].sort((a,b)=>a-b);
+const bar=n=>h('div',{class:'bar'},h('i',{style:'width:'+n+'%'}));
+function show(view,...args){POP.style.display='none';M.replaceChildren();[...document.getElementById('nav').children].forEach(b=>b.classList.toggle('on',b.dataset.v===view));V[view](...args);scrollTo(0,0)}
+const V={};
+V.inicio=()=>{const ids=W.map((_,i)=>i),due=ids.filter(i=>S.c[i]&&S.c[i].d<=today()).length;
+ const cov=Math.round(100*ids.filter(known).reduce((s,i)=>s+W[i][4],0)/D.total);
+ M.append(h('div',{class:'card'},h('h2',{},'Tu progreso'),h('p',{},`Dominas ${ids.filter(known).length} palabras, que suponen el ${cov} % de todo lo que se lee en las fábulas de Esopo.`),bar(cov),h('p',{},`Para repasar hoy: ${due}.`),h('button',{class:'pri',onclick:()=>show('estudiar')},'Estudiar')),
+ h('div',{class:'card'},h('h2',{},'Cómo se usa'),h('ol',{},h('li',{},'Leer: aprende el alfabeto y lee palabras en voz alta.'),h('li',{},'Estudiar: cada día, las palabras pendientes y unas pocas nuevas.'),h('li',{},'Fábulas: estudia sus palabras, léela tocando lo que no sepas y comprueba que la has entendido.'))),
+ h('div',{class:'card noprint'},h('h3',{},'Copia de seguridad'),h('p',{class:'mute'},'El progreso se guarda solo en este navegador.'),h('div',{class:'row'},
+  h('button',{onclick:()=>{const a=h('a',{href:URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'})),download:'esopo-progreso.json'});a.click()}},'Guardar progreso'),
+  h('label',{},'Recuperar: ',h('input',{type:'file',accept:'.json',onchange:e=>e.target.files[0]?.text().then(t=>{try{const o=JSON.parse(t);if(!o.c)throw 0;S=Object.assign({done:{},opt:{}},o);save();show('inicio')}catch(x){alert('Ese archivo no es una copia de Esopo.')}})})))),
+ h('p',{class:'mute'},'Texto: K. Halm, Fabulae Aesopicae collectae (Teubner, 1872), digitalización de First1KGreek (CC BY-SA 4.0). Lemas y análisis: GLAUx (CC BY-SA 4.0), automáticos en su mayor parte. Traducciones y glosas sin revisar. Hadrianus Muratellensis me fecit · CC BY-NC-SA 4.0.'))};
+const ALPHA='Α α alfa a|Β β beta b|Γ γ gamma g (ante γ κ ξ χ, n)|Δ δ delta d|Ε ε épsilon e breve|Ζ ζ dseta ds|Η η eta e larga|Θ θ theta z española|Ι ι iota i|Κ κ kappa k|Λ λ lambda l|Μ μ my m|Ν ν ny n|Ξ ξ xi ks|Ο ο ómicron o breve|Π π pi p|Ρ ρ rho r|Σ σ,ς sigma s (ς al final)|Τ τ tau t|Υ υ ípsilon u francesa|Φ φ fi f|Χ χ ji j suave|Ψ ψ psi ps|Ω ω omega o larga';
+V.leer=()=>{let cur;const q=h('div',{class:'big g'}),a=h('p',{style:'text-align:center;min-height:3em'});
+ const next=()=>{cur=Math.random()*200|0;q.textContent=W[cur][0];a.textContent=''};
+ M.append(h('div',{class:'card'},h('h2',{},'Lee en voz alta'),h('p',{class:'mute'},'Léela tú primero y después compruébalo. La tilde de la transcripción marca dónde cargar la voz.'),q,a,h('div',{class:'row'},h('button',{onclick:()=>a.replaceChildren(h('strong',{},translit(W[cur][0])),h('br'),W[cur][2])},'Comprobar'),h('button',{class:'pri',onclick:next},'Otra palabra'))),
+ h('div',{class:'card'},h('h2',{},'Alfabeto (pronunciación erasmiana)'),h('table',{},ALPHA.split('|').map(r=>{const[M1,m,n,...s]=r.split(' ');return h('tr',{},h('td',{},gr(M1+' '+m)),h('td',{},n),h('td',{},s.join(' ')))}))),
+ h('div',{class:'card'},h('h2',{},'Diptongos y signos'),h('table',{},[['αι ει οι υι','ai, ei, oi, ui'],['αυ ευ ου','au, eu, u'],['ᾳ ῃ ῳ','la iota escrita debajo no suena'],['ἁ','espíritu áspero: se aspira (h inglesa)'],['ἀ','espíritu suave: no suena'],['ά ὰ ᾶ','acentos: indican la sílaba tónica'],['· ;','punto alto = dos puntos o punto y coma; « ; » = interrogación'],['ʼ','elisión: δʼ = δέ']].map(([g,t])=>h('tr',{},h('td',{},gr(g)),h('td',{},t))))));next()};
+function pop(el,x){document.querySelectorAll('.w.sel').forEach(e=>e.classList.remove('sel'));el.classList.add('sel');const[,form,i,tag]=x,w=W[i];
+ POP.firstChild.replaceChildren(h('div',{class:'row'},gr(form),h('span',{class:'mute'},translit(form)),h('button',{style:'margin-left:auto',onclick:()=>{POP.style.display='none';el.classList.remove('sel')}},'Cerrar')),
+  h('div',{},gr(w[1])),h('div',{},h('strong',{},w[2])),h('div',{class:'mute'},morph(tag)),w[3]?h('div',{class:'mute'},'En castellano: '+w[3]):null,h('div',{class:'mute'},w[4]?`Aparece ${w[4]} veces en Esopo.`:''),
+  h('button',{onclick:e=>{S.c[i]={b:1,d:today()};save();e.target.textContent='Añadida a tu repaso ✓'}},'No me la sé: repasarla'));POP.style.display='block'}
+V.fabulas=()=>{M.append(h('p',{class:'mute'},'Ordenadas de más fácil a más difícil.'),h('div',{class:'list'},FB.map((f,k)=>h('button',{onclick:()=>show('fabula',k)},`${S.done[f.n]?'✓ ':''}${k+1}. ${f.es} `,h('span',{class:'mute'},`· ${pct(fableIds(f))} % del vocabulario`),h('br'),gr(f.g)))))};
+V.fabula=k=>{const f=FB[k],ids=fableIds(f),tl=S.opt.tl;
+ M.append(h('h2',{},f.es,h('br'),gr(f.g)),h('p',{class:'mute'},`Halm ${f.n}. Las palabras con puntos aún no las dominas. Toca cualquiera.`),
+ h('div',{class:'row'},h('button',{class:'pri',onclick:()=>session(ids,'tarjetas')},`Estudiar sus ${ids.length} palabras`),h('button',{class:tl?'on':'',onclick:()=>{S.opt.tl=!tl;save();show('fabula',k)}},'Transcripción')));
+ f.p.forEach((p,n)=>{const t=h('p',{class:'text'+(tl?' tl':''),lang:'grc'});p[0].forEach(x=>{t.append(x[0]);const s=h('span',{class:'w'+(known(x[2])?'':' new'),tabindex:0},x[1],tl?h('small',{},translit(x[1])):null);s.onclick=()=>pop(s,x);s.onkeydown=e=>{if(e.key==='Enter')pop(s,x)};t.append(s)});t.append(p[1]);
+  const es=h('p',{hidden:''},f.tr[n]);M.append(h('div',{class:'card'},t,h('button',{onclick:e=>{es.hidden=!es.hidden;e.target.textContent=es.hidden?'Ver traducción':'Ocultar traducción'}},'Ver traducción'),es))});
+ let ok=0,left=f.q.length;
+ M.append(h('div',{class:'card'},h('h3',{},'Fíjate en la gramática'),h('p',{},f.note)),h('div',{class:'card opts'},h('h3',{},'¿La has entendido?'),f.q.map(([q,o])=>{let done;const box=h('div',{},h('p',{},q));shuffle(o).forEach(t=>box.append(h('button',{onclick:e=>{if(done)return;done=1;const g=t===o[0];e.target.classList.add(g?'ok':'no');[...box.querySelectorAll('button')].find(b=>b.textContent===o[0]).classList.add('ok');ok+=g;if(!--left&&ok===f.q.length){S.done[f.n]=1;save()}}},t)));return box})),
+ h('div',{class:'row'},k>0?h('button',{onclick:()=>show('fabula',k-1)},'← Anterior'):null,k<FB.length-1?h('button',{onclick:()=>show('fabula',k+1)},'Siguiente →'):null))};
+function decks(){return[['n100','Las 100 más frecuentes',W.slice(0,100)],['n200','Las 200 más frecuentes',W.slice(0,200)],['n300','Las 300 más frecuentes',W.slice(0,300)],['all',`Todas (${W.length})`,W]].map(([v,t,a])=>[v,t,a.map((_,i)=>i)]).concat(FB.map((f,k)=>['f'+k,'Fábula: '+f.es,fableIds(f)]))}
+V.estudiar=()=>{const ds=decks(),sel=h('select',{style:'max-width:100%',onchange:()=>{S.opt.deck=sel.value;save();info()}},ds.map(([v,t])=>h('option',{value:v},t)));sel.value=S.opt.deck||'n100';
+ const box=h('div'),get=()=>ds.find(d=>d[0]===sel.value)||ds[0],info=()=>{const p=pct(get()[2]);box.replaceChildren(h('p',{},`Dominado: ${p} %`),bar(p))};
+ M.append(h('div',{class:'card'},h('h2',{},'¿Qué quieres estudiar?'),sel,box,h('div',{class:'row',style:'margin-top:14px'},[['tarjetas','Tarjetas'],['elegir','Griego → castellano'],['inversa','Castellano → griego']].map(([m,t])=>h('button',{class:'pri',onclick:()=>session(get()[2],m)},t))),h('p',{class:'mute'},'Cada ronda: hasta 15 palabras (primero las pendientes, luego nuevas). Cada acierto aleja el siguiente repaso: 1, 2, 4, 8, 16 y 32 días. Una palabra se da por dominada tras tres aciertos en repasos sucesivos.')));info()};
+function session(ids,mode){const due=ids.filter(i=>S.c[i]&&S.c[i].d<=today()),fresh=ids.filter(i=>!S.c[i]);
+ let q=shuffle(due).slice(0,15);q=q.concat(fresh.slice(0,Math.min(8,15-q.length)));
+ let extra=false;if(!q.length){q=shuffle(ids).slice(0,15);extra=true}
+ const missed=new Set();let n=0,total=q.length;
+ show('estudiar');const box=h('div',{class:'card'});M.replaceChildren(box);
+ /* un acierto solo sube de caja si la palabra tocaba hoy y no se ha fallado en esta ronda */
+ const answer=(i,g)=>{if(!g){missed.add(i);grade(i,false);q.push(i)}else{if(!missed.has(i)&&!extra)grade(i,true);else if(missed.has(i)){S.c[i]={b:1,d:today()+DAY};save()}n++}};
+ const step=()=>{if(!q.length){box.replaceChildren(h('h2',{},'Ronda terminada'),h('p',{},`${total} palabras; has tenido que repetir ${missed.size}.`+(extra?' Era repaso libre: no tenías nada pendiente.':'')),h('div',{class:'row'},h('button',{class:'pri',onclick:()=>session(ids,mode)},'Otra ronda'),h('button',{onclick:()=>show('estudiar')},'Volver')));return}
+  const i=q.shift(),w=W[i],head=h('div',{class:'row mute'},`${n} de ${total}`,h('button',{style:'margin-left:auto',onclick:()=>show('estudiar')},'Salir'));
+  const back=()=>[h('p',{},gr(w[1])),h('p',{},h('strong',{},w[2])),h('p',{class:'mute'},translit(w[0])+(w[3]?' · en castellano: '+w[3]:''))];
+  if(mode==='tarjetas'){const rev=h('div',{style:'text-align:center'});box.replaceChildren(head,h('div',{class:'big g'},w[0]),rev,h('button',{class:'pri',style:'width:100%',onclick:e=>{rev.replaceChildren(...back());e.target.replaceWith(h('div',{class:'row'},h('button',{style:'flex:1',onclick:()=>{answer(i,false);step()}},'No la sabía'),h('button',{class:'pri',style:'flex:1',onclick:()=>{answer(i,true);step()}},'La sabía')))}},'Dar la vuelta'));return}
+  const inv=mode==='inversa',lab=j=>inv?W[j][0]:W[j][2],pos=W.map((_,j)=>j).filter(j=>j!==i&&W[j][2]!==w[2]);
+  const near=pos.filter(j=>Math.abs(j-i)<80),opts=new Map([[lab(i),i]]);for(const j of shuffle(near.length>9?near:pos)){if(opts.size===4)break;opts.set(lab(j),j)}
+  const fb=h('div'),o=h('div',{class:'opts'});let done;
+  shuffle([...opts]).forEach(([t,j])=>o.append(h('button',{class:inv?'g':'','data-j':j,onclick:e=>{if(done)return;done=1;const g=j===i;e.target.classList.add(g?'ok':'no');o.querySelector(`[data-j="${i}"]`).classList.add('ok');answer(i,g);fb.append(...back(),h('button',{class:'pri',onclick:step},'Seguir'))}},t)));
+  box.replaceChildren(head,h('div',{class:'big'+(inv?'':' g')},inv?w[2]:w[0]),o,fb)};
+ step()}
+V.lista=()=>{const inp=h('input',{placeholder:'Buscar (griego, transcripción o castellano)',style:'width:100%'}),sel=h('select',{},decks().map(([v,t])=>h('option',{value:v},t))),tb=h('table');
+ const plain=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+ const draw=()=>{const q=plain(inp.value),ids=decks().find(d=>d[0]===sel.value)[2];tb.replaceChildren(h('tr',{},h('th',{},'Palabra'),h('th',{},'Significado'),h('th',{},'Veces')),...ids.filter(i=>!q||plain(W[i][1]+' '+translit(W[i][0])+' '+W[i][2]+' '+W[i][3]).includes(q)).map(i=>h('tr',{},h('td',{},gr(W[i][1])),h('td',{},W[i][2],W[i][3]?h('div',{class:'mute'},W[i][3]):null),h('td',{},W[i][4]||''))))};
+ sel.value='n100';inp.oninput=sel.onchange=draw;M.append(h('div',{class:'row noprint'},sel,h('button',{onclick:()=>print()},'Imprimir')),h('p',{class:'noprint'},inp),tb);draw()};
+[['inicio','Inicio'],['leer','Leer'],['estudiar','Estudiar'],['fabulas','Fábulas'],['lista','Vocabulario']].forEach(([v,t])=>document.getElementById('nav').append(h('button',{'data-v':v,onclick:()=>show(v)},t)));
+show('inicio');
+</script></body></html>
