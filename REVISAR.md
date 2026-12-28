@@ -1,6 +1,6 @@
 # Por revisar
 
-- Traducciones, glosas, derivados, notas y preguntas: redactados con IA, sin revisar por un helenista.
+- Traducciones, glosas, derivados, notas, preguntas (también las griegas), lectura a fondo y comentarios: redactados con IA, sin revisar por un helenista.
 - Lemas y análisis morfológicos: en su mayoría automáticos. Las frecuencias heredan sus errores.
 - Significados: se da uno general por lema, que puede no ser el exacto de cada pasaje.
 
@@ -39,3 +39,5 @@
 | 72 | παριων | παριὼν |
 | 40 | ὑπ εὐτελῶν | ὑπʼ εὐτελῶν |
 | 394 | ἑνα καθ | ἕνα καθ |
+| 401 | οἴ μύρμηκες | οἱ μύρμηκες |
+| 401 | Οί δὲ | Οἱ δὲ |

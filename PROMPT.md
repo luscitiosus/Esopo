@@ -14,6 +14,8 @@ Contenido
 - Cada palabra: enunciado de diccionario, significado en castellano, análisis de la forma
   que aparece y derivados castellanos seguros.
 - Cada fábula: traducción propia al castellano, una nota de gramática y preguntas autocorregidas.
+- Cada fábula, lectura a fondo: frase por frase en miembros con traducción literal, verbos señalados,
+  explicación de la construcción, comentario y preguntas en griego.
 
 Funciones
 - Leer: alfabeto y diptongos (pronunciación erasmiana), transcripción con la sílaba tónica

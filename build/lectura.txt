@@ -1,0 +1,671 @@
+@33
+Ἀλώπηξ λιμώττουσα = Una zorra hambrienta,
+ὡς ἐθεάσατο = cuando vio
+ἐπί τινος ἀναδενδράδος = en una parra
+βότρυας κρεμαμένους, = unos racimos colgando,
+ἠβουλήθη αὐτῶν περιγενέσθαι, = quiso apoderarse de ellos,
+καὶ οὐκ ἠδύνατο· = y no podía.
+> La oración principal es ἠβουλήθη … καὶ οὐκ ἠδύνατο; todo lo anterior la prepara. El aoristo (quiso, de golpe) contrasta con el imperfecto (no podía, por más que seguía).
+ἀπαλλαττομένη δὲ = Y mientras se marchaba,
+πρὸς ἑαυτὴν εἶπεν· = dijo para sí:
+,,ὄμφακές εἰσιν.“ = «Están verdes».
+> ἀπαλλαττομένη es participio de presente: habla mientras se va. ὄμφακες es un sustantivo («son agraces»), no un adjetivo.
+Οὕτω καὶ τῶν ἀνθρώπων ἔνιοι, = Así también algunos de los hombres,
+τῶν πραγμάτων ἐφικέσθαι μὴ δυνάμενοι = no pudiendo alcanzar las cosas
+διʼ ἀσθένειαν, = por debilidad,
+τοὺς καιροὺς αἰτιῶνται. = echan la culpa a las circunstancias.
+> τῶν ἀνθρώπων es genitivo partitivo de ἔνιοι. Se niega con μή porque el participio tiene valor general o condicional.
+* La fábula no censura el fracaso, sino la mentira que uno se cuenta después: rebajar lo que no se ha podido conseguir.
+? Τί ἠβούλετο ἡ ἀλώπηξ; | Τῶν βοτρύων περιγενέσθαι. | ¿Qué quería la zorra? Hacerse con los racimos.
+? Τί εἶπεν; | Ὄμφακές εἰσιν. | ¿Qué dijo? Están verdes.
+@233
+Κύων κρέας ἔχουσα = Una perra que tenía carne
+ποταμὸν διέβαινε· = cruzaba un río.
+> κύων es aquí femenino (lo muestran ἔχουσα y después ἑτέραν). διέβαινε, imperfecto, pinta la escena de fondo.
+θεασαμένη δὲ = Y habiendo visto
+τὴν ἑαυτῆς σκιὰν = su propia sombra
+κατὰ τοῦ ὕδατος, = sobre el agua,
+ὑπέλαβεν ἑτέραν κύνα εἶναι, = supuso que era otra perra
+μεῖζον κρέας ἔχουσαν· = que tenía un trozo mayor.
+> ὑπέλαβεν + acusativo con infinitivo: el sujeto de εἶναι (la sombra, sobrentendida) «es otra perra».
+διόπερ ἀφεῖσα τὸ ἴδιον = Por lo cual, soltando el suyo,
+ὥρμησεν = se lanzó
+ὡς τὸ ἐκείνης ἀφαιρησομένη. = para quitarle el de aquella.
+> ὡς + participio de futuro indica la intención.
+Συνέβη δʼ αὐτῇ = Y le sucedió
+ἀμφοτέρων στερηθῆναι, = quedarse sin ambos:
+τοῦ μὲν μὴ ἐφικομένῃ, = del uno, porque no lo alcanzó,
+διότι μηδὲ ἦν, = pues ni siquiera existía;
+τοῦ δʼ, = del otro,
+ὅτι ὑπὸ τοῦ ποταμοῦ παρεσύρη. = porque fue arrastrado por el río.
+> Correlación τοῦ μὲν … τοῦ δέ, «del uno… del otro», que reparte ἀμφοτέρων.
+Πρὸς ἄνδρα πλεονέκτην = Para el hombre codicioso
+ὁ λόγος εὔκαιρος. = es oportuna la fábula.
+> Oración nominal pura: se sobrentiende ἐστί.
+* La perra pierde lo real por perseguir una imagen: codicia y engaño de los sentidos van juntos.
+? Τί ἔφερεν ἡ κύων; | Κρέας ἔφερεν. | ¿Qué llevaba la perra? Carne.
+? Ποῦ εἶδε τὴν σκιάν; | Ἐν τῷ ὕδατι. | ¿Dónde vio la sombra? En el agua.
+@204
+Κόραξ κρέας ἁρπάσας = Un cuervo que había robado carne
+ἐπί τινος δένδρου ἐκάθισεν· = se posó en un árbol.
+> El participio de aoristo (ἁρπάσας) indica una acción anterior a la principal.
+ἀλώπηξ δὲ θεασαμένη αὐτὸν = Y una zorra, habiéndolo visto
+καὶ βουλομένη τοῦ κρέως περιγενέσθαι, = y queriendo hacerse con la carne,
+στᾶσα ἐπῄνει αὐτὸν = poniéndose allí, lo alababa
+ὡς εὐμεγέθη τε καὶ καλὸν, = por grande y hermoso,
+λέγουσα καὶ, = diciendo además
+ὡς πρέπει αὐτῷ μάλιστα τῶν ὀρνέων βασιλεύειν, = que a él más que a nadie le convenía reinar sobre las aves,
+καὶ τοῦτο πάντως ἄν γένοιτο, = y que esto sin duda ocurriría
+εἰ φωνὴν εἶχεν. = si tuviera voz.
+> Los participios θεασαμένη, βουλομένη, στᾶσα, λέγουσα rodean al único verbo principal, ἐπῄνει. El imperfecto muestra la insistencia de la adulación.
+Ὁ δὲ παραστῆσαι αὐτῇ βουλόμενος, = Él, queriendo demostrarle
+ὅτι καὶ φωνὴν ἔχει, = que también tenía voz,
+βαλὼν τὸ κρέας = soltando la carne,
+μεγάλως ἐκεκράγει· = se puso a graznar con fuerza.
+> ὁ δέ marca el cambio de sujeto: «y él». ἐκεκράγει es pluscuamperfecto con valor de imperfecto.
+ἐκείνη δὲ προσδραμοῦσα = Ella, acudiendo a la carrera
+καὶ τὸ κρέας ἁρπάσασα ἔφη· = y arrebatando la carne, dijo:
+„ὦ κόραξ, ἔχεις τὰ πάντα· = «Cuervo, lo tienes todo:
+νοῦν μόνον κτῆσαι.“ = solo adquiere juicio».
+> κτῆσαι es imperativo aoristo medio; no confundir con el infinitivo κτήσασθαι.
+Πρὸς ἄνδρα ἀνόητον = Para el hombre insensato
+ὁ λόγος εὔκαιρος. = es oportuna la fábula.
+> Misma fórmula final que en otras fábulas: conviene aprenderla entera.
+* La adulación funciona porque pide una prueba: para demostrar que vale, el cuervo pierde lo que tenía.
+? Τί εἶχεν ὁ κόραξ; | Κρέας εἶχεν. | ¿Qué tenía el cuervo? Carne.
+? Τίς ἥρπασε τὸ κρέας; | Ἡ ἀλώπηξ. | ¿Quién arrebató la carne? La zorra.
+@420
+Χελώνη καὶ λαγωὸς = Una tortuga y una liebre
+περὶ ὀξύτητος ἤριζον· = discutían sobre su velocidad.
+> Sujeto doble, verbo en plural. περί + genitivo: «acerca de».
+καὶ δὴ προθεσμίαν στήσαντες καὶ τόπον = Y así, habiendo fijado un plazo y un lugar,
+ἀπηλλάγησαν. = se separaron.
+> στήσαντες rige los dos acusativos, προθεσμίαν y τόπον.
+Ὁ μὲν οὖν λαγωὸς = La liebre, por su parte,
+διὰ τὴν φυσικὴν ὠκύτητα = a causa de su rapidez natural
+ἀμελήσας τοῦ δρόμου, = descuidando la carrera,
+πεσὼν παρὰ τὴν ὁδὸν ἐκοιμᾶτο, = echándose junto al camino, dormía;
+ἡ δὲ χελώνη = la tortuga, en cambio,
+συνειδυῖα ἑαυτῇ τὴν βραδύτητα, = consciente de su lentitud,
+οὐ διέλιπε τρέχουσα, = no dejó de correr,
+καὶ οὕτω κοιμώμενον τὸν λαγωὸν παραδραμοῦσα = y así, adelantando a la liebre dormida,
+εἰς τὸ βραβεῖον τῆς νίκης ἀφίκετο. = llegó al premio de la victoria.
+> El período se organiza con μὲν … δέ: liebre frente a tortuga. διαλείπω + participio: «dejar de».
+Ὁ λόγος δηλοῖ, = La fábula muestra
+ὅτι πολλάκις φύσιν ἀμελοῦσαν = que muchas veces a una naturaleza descuidada
+ὁ πόνος ἐνίκησε. = la vence el esfuerzo.
+> Aoristo gnómico (ἐνίκησε): expresa una verdad general y se traduce por presente. Sujeto: ὁ πόνος.
+* No gana la lentitud, sino la constancia: el talento sin atención se malogra.
+? Τίς ἐκοιμᾶτο; | Ὁ λαγωὸς ἐκοιμᾶτο. | ¿Quién dormía? La liebre.
+? Τίς ἐνίκησεν; | Ἡ χελώνη ἐνίκησεν. | ¿Quién venció? La tortuga.
+@343
+Ὄρνιθά τις εἶχεν = Uno tenía una gallina
+ὠὰ χρυσᾶ τίκτουσαν· = que ponía huevos de oro.
+> Orden griego libre: ὄρνιθα (objeto) va delante y τις (sujeto) detrás. τίκτουσαν concuerda con ὄρνιθα.
+καὶ νομίσας = Y creyendo
+ἔνδον αὐτῆς ὄγκον χρυσίου εἶναι, = que dentro de ella había un montón de oro,
+κτείνας = habiéndola matado,
+εὕρηκεν ὁμοίαν τῶν λοιπῶν ὀρνίθων. = la encontró igual a las demás gallinas.
+> νομίζω + acusativo con infinitivo. ὅμοιος suele llevar dativo; aquí aparece con genitivo.
+Ὁ δὲ ἀθρόον πλοῦτον ἐλπίσας εὑρήσειν, = Él, que esperaba encontrar riqueza de golpe,
+καὶ τοῦ μικροῦ ἐστέρηται ἐκείνου. = se ha quedado privado hasta de aquella pequeña.
+> ἐλπίζω pide infinitivo de futuro (εὑρήσειν). ἐστέρηται es perfecto: la pérdida dura.
+Ὁ μῦθος δηλοῖ, = La fábula muestra
+ὅτι δεῖ τοῖς παροῦσιν ἀρκεῖσθαι = que hay que contentarse con lo presente
+καὶ τὴν ἀπληστίαν φεύγειν. = y huir de la avidez.
+> τοῖς παροῦσιν: participio neutro sustantivado en dativo, «lo que se tiene».
+* Quien quiere todo el fruto a la vez destruye lo que lo produce.
+? Τί ἔτικτεν ἡ ὄρνις; | ᾨὰ χρυσᾶ ἔτικτεν. | ¿Qué ponía la gallina? Huevos de oro.
+? Τί ἐποίησεν ὁ ἀνήρ; | Ἔκτεινε τὴν ὄρνιθα. | ¿Qué hizo el hombre? Mató a la gallina.
+@353
+Παιδίον πρόβατα νέμον, = Un muchacho que apacentaba ovejas,
+ὡς λύκον ἐρχόμενον πρὸς διαφθορὰν ὁρῶν, = como si viera venir un lobo a hacer destrozos,
+ἐπικαλούμενον τούς ἀγρότας ἔλεγε· = llamando a los campesinos, decía:
+,,βοηθεῖτε ὧδε· ἔρχεται λύκος.“ = «¡Socorro, aquí! ¡Viene un lobo!».
+> παιδίον es neutro: por eso νέμον y ἐπικαλούμενον. ὡς + participio presenta una apariencia o pretexto: «como si».
+Οἱ δὲ ἀγρόται τρέχοντες = Los campesinos, corriendo,
+τοῦτον εὕρισκον μὴ ἀληθεύειν. = descubrían que no decía la verdad.
+> εὕρισκον, imperfecto: la escena se repite.
+Τοῦτο δὲ ποιήσαντος πολλάκις, = Como él hizo esto muchas veces,
+εὕρισκον ψευδόμενον. = veían que mentía.
+> Genitivo absoluto con el sujeto sobrentendido (αὐτοῦ). εὑρίσκω + participio: «descubrir que».
+Μετὰ δὲ ταῦτα = Después de esto,
+τοῦ λύκου προσελθόντος, = habiendo llegado el lobo
+καὶ τοῦ παιδὸς βοῶντος ,,δεῦτε, λύκος,“ = y gritando el muchacho «¡Venid, el lobo!»,
+οὐκέτι τις ἐπίστευε = ya nadie creía que hubiera
+προσδραμεῖν αὐτῷ καὶ βοηθῆσαι. = que acudir corriendo a ayudarle.
+> Dos genitivos absolutos seguidos: el primero en aoristo (ya llegó), el segundo en presente (está gritando).
+Ὁ δὲ λύκος εὑρηκὼς ἄδειαν = El lobo, habiendo hallado vía libre,
+τὴν ποίμνην πᾶσαν διέφθειρεν εὐκόλως. = destruyó fácilmente todo el rebaño.
+> εὑρηκὼς es participio de perfecto de εὑρίσκω.
+Ὅτι τοσοῦτον ὄφελος τῷ ψεύστῃ, = Que tanto provecho tiene el mentiroso,
+ὅτι καὶ ἀληθῆ λέγων = que incluso diciendo la verdad
+πολλάκις οὐ πιστεύεται. = muchas veces no es creído.
+> καὶ + participio: «aunque». τοσοῦτον es irónico.
+* La confianza se gasta: cuando por fin hay peligro real, las palabras ya no sirven.
+? Τί ἐβόα ὁ παῖς; | Ἔρχεται λύκος. | ¿Qué gritaba el muchacho? Viene un lobo.
+? Διὰ τί οὐκ ἐβοήθησαν; | Ὅτι πολλάκις ἐψεύσατο. | ¿Por qué no ayudaron? Porque había mentido muchas veces.
+@401
+Χειμῶνος ὥρᾳ, = En la estación del invierno,
+τῶν σίτων βραχέντων, = como el trigo se había mojado,
+οἱ μύρμηκες ἔψυχον, = las hormigas lo ponían a secar,
+τέττιξ δὲ λιμώττων = y una cigarra hambrienta
+ᾔτει αὐτούς τροφήν. = les pedía comida.
+> αἰτέω lleva doble acusativo: a quién y qué.
+Οἱ δὲ μύρμηκες εἶπον αὐτῷ· = Las hormigas le dijeron:
+,,διὰ τί τὸ θέρος οὐ συνῆγες τροφήν;“· = «¿Por qué en verano no recogías comida?».
+> διὰ τί, «¿por qué?». τὸ θέρος en acusativo: duración, «durante el verano».
+Ὁ δὲ εἶπεν· ,,οὐκ ἐσχόλαζον, = Ella dijo: «No tenía tiempo,
+ἀλλʼ ᾖδον μουσικῶς.“ = sino que cantaba con arte».
+> ᾖδον es imperfecto de ᾄδω: la iota suscrita y el espíritu lo distinguen de εἶδον.
+Οἱ δὲ γελάσαντες εἶπον· = Ellas, riéndose, dijeron:
+,,ἀλλʼ εἰ θέρους ὥραις ηὔλεις, = «Pues si en el verano tocabas la flauta,
+χειμῶνος ὀρχοῦ.“ = en invierno baila».
+> χειμῶνος, genitivo de tiempo. ὀρχοῦ es imperativo presente medio.
+Ὁ μῦθος δηλοῖ, = La fábula muestra
+ὅτι οὐ δεῖ τινα ἀμελεῖν ἐν παντὶ πράγματι, = que nadie debe descuidarse en ningún asunto,
+ἵνα μὴ λυπηθῇ καὶ κινδυνεύσῃ. = para no afligirse ni correr peligro.
+> Final: ἵνα μή + subjuntivo aoristo.
+* Previsión frente a imprevisión; puede discutirse si las hormigas son prudentes o simplemente duras.
+? Τί ᾔτει ὁ τέττιξ; | Τροφὴν ᾔτει. | ¿Qué pedía la cigarra? Comida.
+? Τί ἐποίει τὸ θέρος; | ᾖδεν. | ¿Qué hacía en verano? Cantaba.
+@256
+Λέοντος κοιμωμένου = Mientras un león dormía,
+μῦς τῷ στόματι ἐπέδραμεν· = un ratón le corrió por la boca.
+> Genitivo absoluto al principio: fija la situación.
+ὁ δὲ ἐξαναστὰς καὶ συλλαβὼν αὐτὸν = Él, levantándose y atrapándolo,
+ἔμελλε καταθοινήσασθαι. = estaba a punto de comérselo.
+> ὁ δέ: cambia el sujeto (ahora el león).
+Ὁ δʼ ἐδεήθη αὐτοῦ = El otro le rogó
+μὴ φαγεῖν αὐτὸν, = que no lo comiera,
+λέγων, ὅτι σωθεὶς = diciendo que, si se salvaba,
+πολλὰς χάριτας αὐτῷ ἀποδώσει· = le devolvería muchos favores.
+γελάσας δὲ αὐτὸν ἀπέλυσε. = Y él, riéndose, lo soltó.
+> δέομαι + genitivo de persona + infinitivo. σωθείς equivale a una condicional.
+Συνέβη οὖν αὐτὸν μετʼ οὐ πολὺ = Sucedió, pues, que él no mucho después
+τῇ τοῦ μυὸς χάριτι περισωθῆναι. = se salvó gracias al favor del ratón.
+> συνέβη + acusativo con infinitivo. Esta frase adelanta el final y luego lo explica.
+Ἐπειδὴ γὰρ συλληφθεὶς ὑπό τινων κυνηγῶν = Pues cuando, capturado por unos cazadores,
+κάλῳ ἐδέθη ἐπί τινι δένδρῳ, = fue atado con una cuerda a un árbol,
+τηνικαῦτα ὁ μῦς ἀκούσας αὐτοῦ στένοντος = entonces el ratón, al oírlo gemir,
+ἐλθὼν τὸν κάλων περιέτρωγε, = fue y se puso a roer la cuerda,
+καὶ λύσας ἔφη· = y tras desatarlo, dijo:
+> ἀκούω + genitivo con participio: percepción directa («lo oyó gemir»).
+„σὺ μὲν οὖν τότε μου κατεγέλασας, = «Tú entonces te burlaste de mí,
+ὡς μὴ προσδοκῶν = como quien no esperaba
+παρʼ ἐμοῦ ἀμοιβὴν κομίσασθαι· = recibir de mí recompensa;
+νῦν δʼ ἴσθι, = ahora sabe
+ὅτι ἐστὶ καὶ παρὰ μυσὶ χάρις.“ = que también entre los ratones hay gratitud».
+> καταγελάω rige genitivo (μου). τότε μέν … νῦν δέ contrapone los dos momentos.
+Ὁ μῦθος δηλοῖ, = La fábula muestra
+ὅτι ἐν καιρῷ μεταβολῆς = que, cuando cambian las circunstancias,
+καὶ οἱ σφόδρα δυνατοὶ = hasta los muy poderosos
+τῶν ἀσθενεστέρων ἐνδεεῖς γίνονται. = llegan a necesitar a los más débiles.
+> ἐνδεής rige genitivo.
+* La jerarquía de fuerza no es fija: la misericordia resulta, además, prudente.
+? Τίς ἔλυσε τὸν λέοντα; | Ὁ μῦς ἔλυσεν αὐτόν. | ¿Quién soltó al león? El ratón.
+? Τί ἐποίησεν ὁ μῦς; | Τὸν κάλων περιέτρωγεν. | ¿Qué hizo el ratón? Royó la cuerda.
+@82
+Βορέας καὶ Ἥλιος = Bóreas y el Sol
+περὶ δυνάμεως ἤριζον· = disputaban sobre su fuerza.
+> Comienzo paralelo al de «La tortuga y la liebre».
+ἔδοξε δὲ αὐτοῖς = Y decidieron
+ἐκείνῳ τὴν νίκην ἀπονεῖμαι, = conceder la victoria a aquel
+ὃς ἂν αὐτῶν = de ellos que
+ἄνθρωπον ὁδοιπόρον ἐκδύσῃ. = lograra desnudar a un caminante.
+> ἔδοξε αὐτοῖς, «les pareció bien, decidieron». ὃς ἄν + subjuntivo: relativa eventual.
+Καὶ ὁ Βορέας ἀρξάμενος σφοδρὸς ἦν· = Bóreas, al empezar, era violento;
+τοῦ δὲ ἀνθρώπου ἀντεχομένου τῆς ἐσθῆτος, = como el hombre se agarraba al vestido,
+μᾶλλον ἐπέκειτο. = arreciaba más.
+> ἀντέχομαι + genitivo: «aferrarse a».
+Ὁ δὲ, ὑπὸ τοῦ ψύχους καταπονούμενος ἔτι μᾶλλον, = El otro, más agobiado aún por el frío,
+καὶ περιττοτέραν ἐσθῆτα προσελάμβανεν, = se ponía encima todavía más ropa,
+ἕως ἀποκαμών ὁ Βορέας = hasta que Bóreas, rendido,
+τῷ Ἡλίῳ μετὰ τοῦτο παρέδωκε. = se lo entregó después al Sol.
+> ὑπό + genitivo señala el agente o causa de la pasiva.
+Κἀκεῖνος τὸ μὲν πρῶτον μετρίως προσέλαμψε· = Y este al principio brilló con moderación;
+τοῦ δὲ ἀνθρώπου = y cuando el hombre
+τὰ περισσὰ τῶν ἱματίων ἀποτιθεμένου, = se quitaba la ropa sobrante,
+σφοδρότερον τὸ καῦμα ἐπέτεινε, = intensificó más el calor,
+μέχρις οὐ πρὸς τὴν ἀλέαν ἀντέχειν μὴ δυνάμενος, = hasta que, no pudiendo resistir el calor,
+ἀποδυσάμενος = desnudándose,
+ποταμοῦ ῥέοντος ἐπὶ λουτρὸν ἀπῄει. = se fue a bañar a un río que corría.
+> κἀκεῖνος = καὶ ἐκεῖνος (crasis). τὸ πρῶτον es adverbial.
+Ὁ λόγος δηλοῖ, = La fábula muestra
+ὅτι πολλάκις τὸ πείθειν = que muchas veces persuadir
+τοῦ βιάζεσθαι ἀνυτικώτερόν ἐστι. = es más eficaz que forzar.
+> Los infinitivos llevan artículo y se declinan: τὸ πείθειν (sujeto), τοῦ βιάζεσθαι (segundo término).
+* Una de las fábulas más políticas: la fuerza provoca resistencia; la suavidad logra que el otro quiera.
+? Τίς ἐνίκησεν; | Ὁ Ἥλιος ἐνίκησεν. | ¿Quién venció? El Sol.
+? Τί ἐστιν ἀνυτικώτερον; | Τὸ πείθειν. | ¿Qué es más eficaz? Persuadir.
+@276
+Λύκος καταπιὼν ὀστοῦν = Un lobo que se había tragado un hueso
+περιῄει ζητῶν τὸν ἰασόμενον. = andaba buscando quien lo curase.
+> περιῄει, imperfecto de περίειμι. El participio de futuro con artículo equivale a una relativa final.
+Περιτυχὼν δὲ ἐρωδιῷ, = Habiéndose topado con una garza,
+τοῦτον παρεκάλει ἐπὶ μισθῷ = le pedía que, por un salario,
+τὸ ὀστοῦν ἐξελεῖν· = le sacara el hueso.
+> περιτυγχάνω rige dativo. ἐπὶ μισθῷ: «a cambio de paga».
+κἀκεῖνος καθεὶς τὴν ἑαυτοῦ κεφαλὴν = Y ella, metiendo su propia cabeza
+εἰς τὸν φάρυγγα αὐτοῦ = en la garganta de él,
+τὸ ὀστοῦν ἐξέσπασε, = extrajo el hueso,
+καὶ τὸν ὁμολογηθέντα μισθὸν ἐξῄτει. = y reclamaba la paga convenida.
+> ἑαυτοῦ (de sí mismo) frente a αὐτοῦ (de él): distingue la cabeza de una y la garganta del otro.
+Ὁ δὲ λύκος γελάσας = El lobo, riendo
+καὶ τοὺς ὀδόντας θήξας φησίν· = y afilando los dientes, dice:
+„ἀρκεῖ σοι καὶ τὸ μόνον = «Te basta incluso con solo
+σῴαν ἐξελεῖν τὴν κεφαλήν.“ = haber sacado sana la cabeza».
+> φησίν es presente histórico: da viveza al desenlace.
+Ὁ λόγος δηλοῖ, = La fábula muestra
+ὅτι μεγίστη παρὰ τοῖς πονηροῖς εὐεργεσία = que el mayor beneficio por parte de los malvados
+τὸ μὴ προσαδικεῖσθαι ὑπʼ αὐτῶν. = es no recibir de ellos un daño añadido.
+> Oración nominal; el sujeto es el infinitivo con artículo.
+* Con quien no reconoce obligaciones, ayudarle no crea ninguna deuda.
+? Τί κατέπιεν ὁ λύκος; | Ὀστοῦν κατέπιεν. | ¿Qué se tragó el lobo? Un hueso.
+? Τίς ἐξεῖλεν αὐτό; | Ὁ ἐρωδιός. | ¿Quién lo sacó? La garza.
+@296
+Μύρμηξ διψήσας, = Una hormiga sedienta,
+κατελθὼν εἰς πηγὴν, = habiendo bajado a una fuente,
+παρασυρεὶς ὑπὸ τοῦ ῥεύματος, = arrastrada por la corriente,
+ἀπεπνίγετο. = se ahogaba.
+> Tres participios de aoristo en orden cronológico y un imperfecto: «se estaba ahogando».
+Περιστερὰ δὲ τοῦτο θεασαμένη, = Una paloma, al ver esto,
+κλῶνα δένδρου περιελοῦσα, = arrancando una rama de un árbol,
+εἰς τὴν πηγὴν ἔῤῥιψεν, = la echó a la fuente,
+ἐφʼ οὗ καὶ καθίσας ὁ μύρμηξ διεσώθη. = y la hormiga, posándose en ella, se salvó.
+> ἐφʼ οὗ = ἐπὶ οὗ, con elisión y aspiración.
+Ἰξευτὴς δέ τις μετὰ τοῦτο = Un pajarero, después de esto,
+τοὺς καλάμους συνθεὶς, = juntando sus cañas,
+ἐπὶ τὸ τὴν περιστερὰν συλλαβεῖν ᾔει. = iba a atrapar a la paloma.
+> ἐπὶ τό + infinitivo expresa finalidad. ᾔει es imperfecto de εἶμι, «iba».
+Τοῦτο δʼ ὁ μύρμηξ ἑωρακὼς, = La hormiga, habiendo visto esto,
+τὸν τοῦ ἰξευτοῦ πόδα ἔδακεν. = mordió el pie del pajarero.
+> El genitivo va encajado entre artículo y nombre: τὸν (τοῦ ἰξευτοῦ) πόδα.
+Ὁ δὲ ἀλγήσας = Él, dolorido,
+τούς τε καλάμους ἔῤῤιψε, = tiró las cañas
+καὶ τὴν περιστερὰν αὐτίκα φυγεῖν ἐποίησεν. = e hizo que la paloma huyera al instante.
+> τε … καί une las dos consecuencias.
+Ὁ μῦθος δηλοῖ, = La fábula muestra
+ὅτι δεῖ τοῖς εὐεργέταις χάριν ἀποδιδόναι. = que hay que devolver el favor a los bienhechores.
+> χάριν ἀποδιδόναι, «corresponder».
+* Reverso de «El lobo y la garza»: aquí el beneficio sí crea un vínculo.
+? Τίς ἔσωσε τὸν μύρμηκα; | Ἡ περιστερά. | ¿Quién salvó a la hormiga? La paloma.
+? Τί ἔδακεν ὁ μύρμηξ; | Τὸν πόδα τοῦ ἰξευτοῦ. | ¿Qué mordió la hormiga? El pie del pajarero.
+@98
+Γεωργός τις, μέλλων καταλύειν τὸν βίον, = Un labrador que estaba a punto de acabar su vida
+καὶ βουλόμενος τούς ἑαυτοῦ παῖδας = y queriendo que sus hijos
+πεῖραν λαβεῖν τῆς γεωργίας, = adquirieran experiencia en la agricultura,
+προσκαλεσάμενος αὐτούς ἔφη· = llamándolos, dijo:
+> βούλομαι + acusativo con infinitivo (παῖδας … λαβεῖν).
+,,παῖδες ἐμοὶ, ἐγὼ μὲν ἤδη τοῦ βίου ὑπέξειμι, = «Hijos míos, yo ya me retiro de la vida;
+ὑμεῖς δʼ, = vosotros,
+ἅπερ ἐν τῇ ἀμπέλῳ μοι κέκρυπται, = lo que tengo escondido en la viña
+ζητήσαντες, εὑρήσετε πάντα.“ = buscadlo y lo encontraréis todo».
+> μοι es dativo agente con el perfecto pasivo. El neutro plural (ἅπερ) lleva verbo en singular (κέκρυπται).
+Οἱ μὲν οὖν οἰηθέντες = Ellos, creyendo
+θησαυρὸν ἐκεῖ που κατορωρύχθαι, = que allí en alguna parte había un tesoro enterrado,
+πᾶσαν τὴν τῆς ἀμπέλου γῆν = toda la tierra de la viña,
+μετὰ τὴν ἀποβίωσιν τοῦ πατρὸς κατέσκαψαν· = tras la muerte del padre, cavaron;
+καὶ θησαυρῷ μὲν οὐ περιέτυχον, = no encontraron tesoro,
+ἡ δὲ ἄμπελος, καλῶς σκαφεῖσα, = pero la viña, bien cavada,
+πολλαπλασίονα τὸν καρπὸν ἀνέδωκεν. = dio un fruto muchas veces mayor.
+> El padre no miente: juega con la ambigüedad de lo «escondido». μὲν … δέ marca la sorpresa.
+Ὁ μῦθος δηλοῖ, = La fábula muestra
+ὅτι ὁ κάματος θησαυρός ἐστι τοῖς ἀνθρώποις. = que el trabajo es un tesoro para los hombres.
+> El artículo señala el sujeto (ὁ κάματος); el predicado (θησαυρός) va sin él.
+* Se puede leer como elogio del trabajo y también como lección sobre cómo enseñar: no basta con decirlo.
+? Ποῦ ἔσκαψαν οἱ παῖδες; | Ἐν τῇ ἀμπέλῳ. | ¿Dónde cavaron los hijos? En la viña.
+? Τί ἐστι θησαυρός; | Ὁ κάματος. | ¿Qué es un tesoro? El trabajo.
+@90
+Γέρων ποτὲ ξύλα κόψας = Un anciano que una vez había cortado leña
+[καὶ] ταῦτα φέρων = [y] llevándola
+πολλὴν ὁδὸν ἐβάδιζε. = recorría un largo camino.
+> Los corchetes indican que el editor considera sospechosa la palabra.
+Διὰ δὲ τὸν κόπον τῆς ὁδοῦ = Por el cansancio del camino,
+ἀποθέμενος τὸ φορτίον = dejando la carga en el suelo,
+τὸν Θάνατον ἐπεκαλεῖτο. = llamaba a la Muerte.
+> ἐπεκαλεῖτο, imperfecto medio: la invocaba una y otra vez. θάνατος es masculino.
+Τοῦ δὲ Θανάτου φανέντος καὶ πυθομένου, = Habiendo aparecido la Muerte y preguntado
+διʼ ἣν αἰτίαν αὐτὸν παρακαλεῖται, = por qué motivo la llamaba,
+ὁ γέρων ἔφη· = el anciano dijo:
+,,ἵνα τὸ φορτίον ἄρῃς.“ = «Para que me levantes la carga».
+[θανεῖν δὲ οὐ θέλω.] = [Pero no quiero morir].
+> Interrogativa indirecta con relativo (διʼ ἣν αἰτίαν). La frase entre corchetes parece una glosa añadida.
+Ὁ λόγος δηλοῖ, = La fábula muestra
+ὅτι πᾶς ἄνθρωπος φιλόζωος ἐν τῷ βίῳ, = que todo hombre está apegado a la vida,
+κἂν δυστυχῇ. = aunque sea desgraciado.
+> κἂν = καὶ ἐάν + subjuntivo.
+* El humor está en la rectificación: se desea la muerte hasta que acude.
+? Τί ἔφερεν ὁ γέρων; | Ξύλα ἔφερεν. | ¿Qué llevaba el anciano? Leña.
+? Τίνα ἐκάλει; | Τὸν Θάνατον. | ¿A quién llamaba? A la Muerte.
+@179
+Δρῦν ἄνεμος ἐκριζώσας = El viento, habiendo arrancado una encina,
+ἐν ποταμῷ ἔῤῥιψεν. = la arrojó a un río.
+> El objeto (δρῦν) abre la frase porque es el protagonista.
+Ἡ δὲ φερομένη = Ella, mientras era arrastrada,
+τοὺς καλάμους ἐρωτᾷ· = pregunta a las cañas:
+„πῶς ὑμεῖς, ἀσθενεῖς ὄντες καὶ λεπτοὶ, = «¿Cómo vosotras, siendo débiles y delgadas,
+ὑπὸ τῶν βιαίων ἀνέμων οὐκ ἐκριζοῦσθε;“ = no sois arrancadas por los vientos violentos?».
+> ὄντες tiene valor concesivo: «a pesar de ser».
+Οἱ δὲ εἶπον· = Ellas dijeron:
+„ὑμεῖς τοῖς ἀνέμοις μάχεσθε καὶ ἀνθίστασθε, = «Vosotras lucháis contra los vientos y os oponéis,
+καὶ διὰ τοῦτο ἐκριζοῦσθε· = y por eso sois arrancadas;
+ἡμεῖς δὲ, παντὶ ἀνέμῳ ὑποπίπτοντες, = nosotras, en cambio, cediendo ante todo viento,
+ἀβλαβεῖς διαμένομεν.“ = permanecemos ilesas».
+> ὑμεῖς … ἡμεῖς δέ contrapone dos conductas.
+Ὅτι οὐ δεῖ ἀνθίστασθαι τοῖς κρατοῦσιν, = Que no hay que oponerse a los que mandan,
+ἀλλʼ ὑποτάττεσθαι καὶ ὑπακούειν. = sino someterse y obedecer.
+> τοῖς κρατοῦσιν: participio sustantivado.
+* La moraleja aconseja sumisión; merece discutirse si es prudencia o resignación, y si vale frente a una injusticia.
+? Τίς ἔῤῥιψε τὴν δρῦν; | Ὁ ἄνεμος. | ¿Quién arrojó la encina? El viento.
+? Διὰ τί οὐκ ἐκριζοῦνται οἱ κάλαμοι; | Ὅτι ὑποπίπτουσιν. | ¿Por qué no son arrancadas las cañas? Porque ceden.
+@357
+Περιστερὰ δίψει συνεχομένη, = Una paloma acosada por la sed,
+ὡς ἐθεάσατο ἔν τινι πίνακι = cuando vio en un cuadro
+κρατῆρα ὕδατος γεγραμμένον, = una crátera de agua pintada,
+ὑπέλαβεν ἀληθινὸν εἶναι· = creyó que era de verdad.
+> δίψει, dativo de causa. γεγραμμένον, participio perfecto: «pintada».
+διόπερ πολλῷ τῷ ῥοίζῳ ἐνεχθεῖσα = Por eso, lanzándose con gran ímpetu,
+ἔλαθεν ἑαυτὴν τῷ πίνακι ἐμπεσοῦσα καὶ ἐντινάξασα. = sin darse cuenta chocó contra el cuadro y se golpeó.
+> Con λανθάνω el verbo en forma personal se traduce como «sin darse cuenta» y el participio lleva la acción principal.
+Συνέβη οὖν αὐτῇ, τῶν πτερῶν περικλασθέντων, = Y le sucedió que, rotas las alas,
+ἐπὶ τὴν γῆν καταπεσοῦσαν = caída al suelo,
+ὑπό τινος τῶν παρατυχόντων καταληφθῆναι. = fue capturada por uno de los presentes.
+> τινος (enclítico, «uno») lleva partitivo τῶν παρατυχόντων.
+Οὕτως ἔνιοι τῶν ἀνθρώπων, = Así algunos hombres,
+διὰ σφοδρὰς ἐπιθυμίας = por deseos violentos,
+ἀπερισκέπτως τοῖς πράγμασιν ἐπιχειροῦντες, = emprendiendo las cosas sin reflexión,
+ἑαυτοὺς εἰς ὄλεθρον βάλλουσι. = se arrojan a la ruina.
+> ἐπιχειρέω rige dativo.
+* La urgencia del deseo anula el examen de lo que se ve. Da pie a hablar de apariencia y realidad.
+? Τί εἶδεν ἡ περιστερά; | Κρατῆρα ὕδατος γεγραμμένον. | ¿Qué vio la paloma? Una crátera pintada.
+? Τί ἔπαθεν; | Τὰ πτερὰ περιεκλάσθη. | ¿Qué le pasó? Se le rompieron las alas.
+@359
+Ἀνθρώπων ἕκαστος δύο πήρας φέρει, = Cada hombre lleva dos alforjas,
+τὴν μὲν ἔμπροσθεν, τὴν δὲ ὄπισθεν, = una delante y otra detrás,
+γέμει δὲ κακῶν ἑκατέρα· = y cada una está llena de males;
+ἀλλʼ ἡ μὲν ἔμπροσθεν ἀλλοτρίων, = pero la de delante, de los ajenos,
+ἡ δὲ ὄπισθεν τῶν αὐτοῦ τοῦ φέροντος. = y la de detrás, de los del propio portador.
+> El artículo convierte el adverbio en adjetivo: ἡ ἔμπροσθεν, «la de delante».
+Καὶ διὰ τοῦτο οἱ ἄνθρωποι = Y por eso los hombres
+τὰ μὲν ἐξ αὐτῶν κακὰ οὐχ ὁρῶσι, = no ven los males que salen de ellos mismos,
+τὰ δὲ ἀλλότρια πάνυ ἀκριβῶς θεῶνται. = pero contemplan los ajenos con toda exactitud.
+> Toda la frase se apoya en μὲν … δέ. ὁρῶσι y θεῶνται son presentes contractos de verbos en -άω.
+* Una imagen para el sesgo de juzgar a los demás con más rigor que a uno mismo.
+? Πόσας πήρας φέρει ὁ ἄνθρωπος; | Δύο φέρει. | ¿Cuántas alforjas lleva? Dos.
+? Ποῦ ἐστι τὰ ἴδια κακά; | Ὄπισθεν. | ¿Dónde están los males propios? Detrás.
+@197
+Κοιλία καὶ πόδες = El vientre y los pies
+περὶ δυνάμεως ἤριζον. = disputaban sobre su fuerza.
+> La misma apertura que en «Bóreas y el Sol».
+Παρʼ ἕκαστα δὲ τῶν ποδῶν λεγόντων, = Como los pies decían a cada momento
+ὅτι προέχουσι τῇ ἰσχύϊ τοσοῦτον, = que aventajaban tanto en vigor,
+ὥστε καὶ αὐτὴν τὴν γαστέρα βαστάζειν, = que hasta cargaban con el propio vientre,
+ἐκείνη ἀπεκρίνατο· = este respondió:
+> ὥστε + infinitivo: consecuencia. παρʼ ἕκαστα, «a cada paso».
+„ὦ οὗτοι, ἐὰν μὴ ἐγὼ τροφὴν προσλάβωμαι, = «Amigos, si yo no tomo alimento,
+οὐδʼ ὑμεῖς βαστάζειν δυνήσεσθε.“ = tampoco vosotros podréis cargar».
+> Condicional eventual: ἐάν + subjuntivo, futuro en la principal.
+Οὕτω καὶ ἐπὶ τῶν στρατευμάτων = Así también en los ejércitos
+ἀδύνατοί εἰσιν οἱ στρατιῶται, = los soldados son impotentes
+ἄν μὴ οἱ στρατηγοὶ ἄριστα φρονῶσι. = si los generales no piensan lo mejor.
+> ἄν = ἐάν (no la partícula modal).
+* Disputa sobre quién sostiene a quién; la fábula toma partido por la dirección. Puede preguntarse si no es mutuo.
+? Τίνες ἤριζον; | Ἡ κοιλία καὶ οἱ πόδες. | ¿Quiénes disputaban? El vientre y los pies.
+? Τίνος δεῖται ἡ κοιλία; | Τροφῆς δεῖται. | ¿Qué necesita el vientre? Alimento.
+@237
+Λαγωοὶ καταγνόντες ἑαυτῶν δειλίαν = Unas liebres, condenando su propia cobardía,
+ἔγνωσαν δεῖν ἑαυτοὺς κατακρημνίσαι. = decidieron que debían despeñarse.
+> καταγιγνώσκω: genitivo de la persona y acusativo del cargo. ἔγνωσαν, «resolvieron».
+Παραγενομένων δὲ αὐτῶν ἐπί τινα κρημνὸν, = Cuando llegaron a un precipicio
+ᾧ λίμνη ἐπέκειτο, = junto al que había una laguna,
+ἐνταῦθα βάτραχοι ἀκούσαντες τῆς ποδοψοφίας = allí unas ranas, al oír el ruido de pisadas,
+ἑαυτοὺς εἰς τὰ βάθη τῆς λίμνης ἐδίδοσαν. = se zambulleron en lo hondo de la laguna.
+> ἀκούω + genitivo de la cosa oída. ἑαυτοὺς ἐδίδοσαν, «se entregaban, se lanzaban».
+Εἷς δέ τις τῶν λαγωῶν θεασάμενος αὐτοὺς = Una de las liebres, al verlas,
+ἔφη πρὸς τοὺς ἑτέρους· = dijo a las demás:
+„ἀλλὰ μηκέτι ἑαυτοὺς κατακρημνίσωμεν· = «No nos despeñemos ya:
+ἰδοὺ γὰρ εὕρηνται καὶ ἡμῶν δειλότερα ζῶα.“ = mirad, se han encontrado animales más cobardes que nosotras».
+> Neutro plural (ζῶα) con comparativo y genitivo (ἡμῶν). εὕρηνται, perfecto pasivo.
+Οὕτω καὶ τοῖς ἀνθρώποις = Así también para los hombres
+αἱ τῶν ἄλλων δυστυχίαι = las desgracias de los otros
+τῶν ἰδίων δυστυχημάτων παραμύθιον γίνονται. = sirven de consuelo de las propias.
+> αἱ … δυστυχίαι encierra el genitivo τῶν ἄλλων.
+* El consuelo por comparación: eficaz, aunque no muy noble.
+? Ποῖ ἦλθον οἱ λαγωοί; | Ἐπὶ κρημνόν. | ¿Adónde fueron las liebres? A un precipicio.
+? Τίνες ἔφυγον; | Οἱ βάτραχοι. | ¿Quiénes huyeron? Las ranas.
+@322
+Ὄνος ἅλας βαστάζων = Un burro que cargaba sal
+ποταμὸν διήρχετο· = atravesaba un río.
+> ἅλας es aquí acusativo plural de ἅλς.
+ὀλισθήσας δὲ ὡς κατέπεσεν εἰς τὸ ὕδωρ, = Cuando, resbalando, cayó al agua,
+ἐκτακέντος τοῦ ἁλὸς, = derretida la sal,
+κουφότερος ἐξανέστη· = se levantó más ligero.
+> Genitivo absoluto: ἐκτακέντος, participio aoristo pasivo de ἐκτήκω.
+εὐφρανθεὶς δὲ ἐπὶ τούτῳ, = Alegre por esto,
+ἐπειδὴ ὕστερόν ποτε σπόγγους ἐμπεφορτισμένος = cuando una vez más tarde, cargado de esponjas,
+ποταμὸν διέβαινεν, = cruzaba un río,
+ᾠήθη [δεῖν] ὅτι, = pensó que,
+ἐὰν πάλιν πέσῃ, = si volvía a caer,
+ἐλαφρότερος διεγερθήσεται· = se levantaría más ligero.
+καὶ δὴ ἑκὼν ὠλίσθησε. = Y resbaló a propósito.
+> El burro generaliza a partir de un solo caso. ἑκών, «queriendo».
+Συνέβη δʼ αὐτῷ, τῶν σπόγγων ἀνασπασάντων τὸ ὕδωρ, = Pero le sucedió que, absorbiendo el agua las esponjas,
+μὴ δυναμένῳ ἐξανίστασθαι, = no pudiendo levantarse,
+ἐνταῦθα ἀποπνιγῆναι. = allí se ahogó.
+> συνέβη αὐτῷ … ἀποπνιγῆναι; δυναμένῳ concuerda con αὐτῷ.
+Οὕτω καὶ τῶν ἀνθρώπων ἔνιοι = Así también algunos hombres
+τὰς ἰδίας ἐπινοίας λανθάνουσι = no se dan cuenta de que sus propias ocurrencias
+συμφορῶν αἰτίας ἔχοντες. = les son causas de desgracias.
+> λανθάνω + participio (ἔχοντες): «tienen sin saberlo».
+* Excelente ejemplo de inducción precipitada: lo que funcionó con la sal no vale con las esponjas.
+? Τί ἐβάσταζεν ὁ ὄνος τὸ πρῶτον; | Ἅλας. | ¿Qué cargaba primero? Sal.
+? Τί ἐβάσταζεν ὕστερον; | Σπόγγους. | ¿Qué cargaba después? Esponjas.
+@333
+Ὄνος, δορὰν λέοντος ἐπενδυθεὶς, = Un burro que se había puesto una piel de león
+λέων ἐνομίζετο πᾶσι· = era tenido por león por todos;
+καὶ φυγὴ μὲν ἦν ἀνθρώπων, = y había huida de hombres
+φυγὴ δὲ ποιμνίων. = y huida de rebaños.
+> πᾶσι, dativo agente. La repetición de φυγή imita el pánico.
+Ὡς δὲ ἀνέμου πνεύσαντος = Pero cuando, al soplar el viento,
+ἡ δορὰ περιῃρέθη = la piel le fue arrancada
+καὶ γυμνὸς ὁ ὄνος ἦν, = y el burro quedó desnudo,
+τότε πάντες ἐπιδραμόντες = entonces todos, acudiendo a la carrera,
+ξύλοις καὶ ῥοπάλοις αὐτὸν ἔπαιον. = lo golpeaban con palos y garrotes.
+> ξύλοις καὶ ῥοπάλοις, dativos instrumentales.
+Ὅτι πένης καὶ ἰδιώτης ὤν, = Que, siendo pobre y un hombre corriente,
+μὴ μιμοῦ τὰ τῶν πλουσίων, = no imites las cosas de los ricos,
+μή ποτε καταγελασθῇς καὶ κινδυνεύσῃς· = no sea que se burlen de ti y corras peligro,
+τὸ γὰρ ξένον ἀνοίκειον. = pues lo extraño no le corresponde a uno.
+> μὴ μιμοῦ: prohibición en presente. μή ποτε + subjuntivo: temor.
+* La apariencia dura lo que tarda en soplar el viento; la moraleja, además, refleja una sociedad de clases rígidas.
+? Τί ἐνεδύσατο ὁ ὄνος; | Δορὰν λέοντος. | ¿Qué se puso el burro? Una piel de león.
+? Τί περιεῖλε τὴν δοράν; | Ὁ ἄνεμος. | ¿Qué le quitó la piel? El viento.
+@40
+Ἀλώπηξ θεασαμένη ἐγκάθειρκτον λέοντα, = Una zorra, viendo a un león encerrado
+καὶ τούτου στᾶσα ἐγγὺς, = y poniéndose cerca de él,
+δεινῶς αὐτὸν ὕβριζεν. = lo insultaba terriblemente.
+> ἐγγύς rige genitivo (τούτου).
+Ὁ δὲ λέων ἔφη πρὸς αὐτήν· = El león le dijo:
+,,οὐ σύ με καθυβρίζεις, = «No eres tú quien me insulta,
+ἀλλʼ ἡ προσπεσοῦσά μοι ἀτυχία.“ = sino la desgracia que me ha sobrevenido».
+> El pronombre expreso σύ es enfático: «no tú».
+Ὁ μῦθος οὗτος δηλοῖ, = Esta fábula muestra
+ὡς πολλοὶ τῶν ἐνδόξων, = que muchos de los ilustres,
+δυσπραγίαις περιπίπτοντες, = al caer en desgracias,
+ὑπʼ εὐτελῶν ἐξουθενοῦνται. = son despreciados por gente insignificante.
+> ὡς equivale aquí a ὅτι.
+* El valor para insultar no viene de la zorra, sino de los barrotes.
+? Ποῦ ἦν ὁ λέων; | Ἐγκάθειρκτος ἦν. | ¿Dónde estaba el león? Encerrado.
+? Τίς ὕβριζεν αὐτόν; | Ἡ ἀλώπηξ. | ¿Quién lo insultaba? La zorra.
+@47
+Ἀλώπηξ εἰσελθοῦσα εἰς πλάστου ἐργαστήριον, = Una zorra que entró en el taller de un escultor
+καὶ ἕκαστον τῶν ἐνόντων διερευνῶσα = y que examinaba cada una de las cosas de dentro,
+ὡς περιέτυχε τραγῳδῶν προσώπῳ, = cuando se topó con una máscara trágica,
+τοῦτο ἐπάρασα εἶπεν· = levantándola, dijo:
+,,οἵα κεφαλὴ ἐγκέφαλον οὐκ ἔχει.“ = «¡Qué cabeza, y no tiene cerebro!».
+> πρόσωπον significa «rostro» y también «máscara». Juego de palabras: κεφαλή / ἐγκέφαλος.
+Ὁ λόγος εὔκαιρος = La fábula es oportuna
+πρὸς ἄνδρα μεγαλοπρεπῆ μὲν σώματι, = para el hombre magnífico de cuerpo,
+κατὰ ψυχὴν δὲ ἀλόγιστον. = pero sin juicio en el alma.
+> σώματι (dativo) y κατὰ ψυχήν (preposición) expresan lo mismo: «en cuanto a».
+* Belleza exterior sin pensamiento: enlaza con la distinción griega entre σῶμα y ψυχή.
+? Τί εὗρεν ἡ ἀλώπηξ; | Τραγῳδοῦ πρόσωπον. | ¿Qué encontró la zorra? Una máscara de actor.
+? Τί οὐκ ἔχει ἡ κεφαλή; | Ἐγκέφαλον. | ¿Qué no tiene la cabeza? Cerebro.
+@86
+Γαλῆ εἰσελθοῦσα εἰς χαλκέως ἐργαστήριον, = Una comadreja que entró en el taller de un herrero
+τὴν ἐκεῖ κειμένην ῥίνην περιέλειχε. = lamía la lima que había allí.
+> τὴν ἐκεῖ κειμένην ῥίνην: participio atributivo, «la lima que estaba allí».
+Συνέβη δὲ ἐκτριβομένης τῆς γλώσσης = Y sucedió que, al desgastarse la lengua,
+πολὺ αἷμα φέρεσθαι. = corría mucha sangre.
+> Genitivo absoluto dentro de una construcción con συνέβη.
+Ἡ δὲ ἐτέρπετο, = Ella disfrutaba,
+ὑπονοοῦσά τι τοῦ σιδήρου ἀφαιρεῖσθαι, = suponiendo que quitaba algo al hierro,
+μέχρι παντελῶς ἀπέβαλε τὴν γλῶσσαν. = hasta que perdió del todo la lengua.
+> τι τοῦ σιδήρου: «algo del hierro», partitivo.
+Ὁ λόγος εἴρηται = La fábula se ha dicho
+πρὸς τούς ἐν φιλονεικίαις = para quienes en las disputas
+ἑαυτούς καταβλάπτοντας. = se perjudican a sí mismos.
+> τούς … καταβλάπτοντας, con el complemento encajado en medio.
+* Quien porfía cree estar ganando mientras se desgasta.
+? Τί περιέλειχεν ἡ γαλῆ; | Ῥίνην. | ¿Qué lamía la comadreja? Una lima.
+? Τί ἀπέβαλεν; | Τὴν γλῶσσαν. | ¿Qué perdió? La lengua.
+@111
+Γυνή τις χήρα ὄρνιν εἶχε = Una viuda tenía una gallina
+καθʼ ἑκάστην ἡμέραν ὠὸν αὐτῇ τίκτουσαν. = que le ponía un huevo cada día.
+> καθʼ ἑκάστην ἡμέραν, distributivo: «cada día».
+Νομίσασα δὲ, ὡς, εἰ πλείους τῇ ὄρνιθι κριθὰς παραβάλοι, = Creyendo que, si le echaba más cebada,
+δὶς τέξεται τῆς ἡμέρας, = pondría dos veces al día,
+τοῦτο πεποίηκεν. = así lo hizo.
+> El optativo (παραβάλοι) marca que es un pensamiento de la mujer. δὶς τῆς ἡμέρας, «dos veces al día».
+Ἡ δʼ ὄρνις, πιμελὴς γενομένη, = Pero la gallina, puesta gorda,
+οὐδʼ ἅπαξ τῆς ἡμέρας τεκεῖν ἠδύνατο. = ni una vez al día podía poner.
+> δὶς / οὐδʼ ἅπαξ: de dos a ninguna.
+Ὁ μῦθος δηλοῖ, ὅτι οἱ διὰ πλεονεξίαν = La fábula muestra que quienes por codicia
+τῶν πλειόνων ἐπιθυμοῦντες = desean más
+καὶ τὰ παρόντα ἀποβάλλουσι. = pierden también lo presente.
+> ἐπιθυμέω rige genitivo.
+* Hermana de «La gallina de los huevos de oro»: forzar la fuente la agota.
+? Τί ἔτικτεν ἡ ὄρνις; | Ὠὸν ἔτικτεν. | ¿Qué ponía la gallina? Un huevo.
+? Διὰ τί οὐκέτι ἔτικτεν; | Ὅτι πιμελὴς ἐγένετο. | ¿Por qué dejó de poner? Porque engordó.
+@394
+Ἐνέμοντο τρεῖς μετʼ ἀλλήλων βόες. = Pacían juntos tres toros.
+> βόες sirve para buey, vaca o toro; el título precisa ταῦροι.
+Λέων δὲ τούτους φαγεῖν θέλων, = Un león que quería comérselos
+διὰ τὴν ὁμόνοιαν ἐδειλία· = no se atrevía a causa de su unión.
+> ὁμόνοια, «el pensar lo mismo»: la concordia.
+αἱμύλοις δὲ λόγοις τούτους διαχωρίσας, = Pero separándolos con palabras lisonjeras,
+μεμονωμένους, = una vez aislados,
+τούτων ἕνα καθʼ ἕνα εὑρών, = encontrándolos uno por uno,
+ἀδεῶς ἤσθιεν. = los devoraba sin temor.
+> λόγοις, dativo instrumental. Los imperfectos ἐδειλία y ἤσθιεν enmarcan el antes y el después.
+* La fábula no trae moraleja escrita: la alumna puede proponer una, a ser posible en una frase.
+? Πόσοι ἦσαν οἱ βόες; | Τρεῖς ἦσαν. | ¿Cuántos eran? Tres.
+? Πῶς διεχώρισεν αὐτοὺς ὁ λέων; | Αἱμύλοις λόγοις. | ¿Cómo los separó? Con palabras lisonjeras.
+@72
+Ἀστρολόγος ἐξιὼν ἑκάστοτε ἑσπέρας = Un astrónomo que salía cada tarde
+ἔθος εἶχε τοὺς ἀστέρας ἐπισκοπῆσαι· = tenía costumbre de observar las estrellas.
+> ἑσπέρας, genitivo de tiempo. ἔθος εἶχε + infinitivo.
+καὶ δή ποτε περιιὼν εἰς τὸ προάστειον, = Y una vez, rondando por las afueras
+καὶ τὸν νοῦν ὅλον ἔχων ἐν τῷ οὐρανῷ, = y con toda su atención en el cielo,
+ἔλαθε καταπεσὼν εἰς φρέαρ. = cayó sin darse cuenta en un pozo.
+> ἔλαθε καταπεσών: como en «La paloma sedienta».
+Ὀδυρομένου δὲ αὐτοῦ καὶ βοῶντος, = Mientras él se lamentaba y gritaba,
+παριὼν τις ὡς ἤκουσε τῶν στεναγμῶν, = uno que pasaba, cuando oyó los gemidos,
+προσελθὼν καὶ μαθὼν τὰ συμβεβηκότα, = acercándose y enterándose de lo ocurrido,
+ἔφη πρὸς αὐτόν· = le dijo:
+,,ὦ οὗτος, σὺ τὰ ἐν οὐρανῷ βλέπειν πειρώμενος = «Oye, tú, que intentas ver lo del cielo,
+τὰ ἐπὶ τῆς γῆς οὐχ ὁρᾷς;“ = ¿no ves lo de la tierra?».
+> τὰ ἐν οὐρανῷ / τὰ ἐπὶ τῆς γῆς: el artículo sustantiva el complemento.
+Τῷ λόγῳ τούτῳ χρήσαιτο ἄν τις = Uno podría usar esta fábula
+πρὸς ἐκείνους τῶν ἀνθρώπων, = para aquellos hombres
+οἳ παραδόξως ἀλαζονεύοντες = que, presumiendo de cosas increíbles,
+οὐδὲ τὰ κοινὰ τοῖς ἀνθρώποις ἐπιτελεῖν δύνανται. = no pueden cumplir ni las corrientes entre los hombres.
+> χράομαι rige dativo. Optativo + ἄν: posibilidad.
+* La anécdota se contaba de Tales (Platón, Teeteto 174a): sirve para hablar en clase del filósofo y la vida práctica.
+? Ποῖ ἔπεσεν ὁ ἀστρολόγος; | Εἰς φρέαρ. | ¿Dónde cayó? A un pozo.
+? Τί ἔβλεπεν; | Τοὺς ἀστέρας. | ¿Qué miraba? Las estrellas.
+@375
+Ποιμὴν μικρὸν λύκον εὑρὼν ἐθρέψατο, = Un pastor que encontró un lobezno lo crio,
+εἶτα σκύμνον γενόμενον = luego, hecho ya un cachorro,
+ἐδίδαξεν ἁρπάζειν ἐκ τῶν σύνεγγυς ποιμνίων. = le enseñó a robar de los rebaños vecinos.
+> διδάσκω + acusativo de persona + infinitivo.
+Ὁ λύκος δὲ διδαχθεὶς ἔφη· = El lobo, una vez enseñado, dijo:
+,,ὅρα, μή πως σὺ ἐθίσας με ἁρπάζειν, = «Mira no sea que tú, por acostumbrarme a robar,
+πολλὰ τῶν σεαυτοῦ προβάτων ζητήσῃς.“ = tengas que buscar muchas de tus propias ovejas».
+> ὅρα μή + subjuntivo: advertencia.
+Οἱ τῇ φύσει δεινοὶ, = Los que son temibles por naturaleza,
+ἁρπάζειν καὶ πλεονεκτεῖν μαθόντες, = habiendo aprendido a robar y a querer más,
+τοὺς διδάξαντας πολλάκις πλείονα ἔβλαψαν. = muchas veces dañan más a quienes les enseñaron.
+> ἔβλαψαν, aoristo gnómico: se traduce por presente.
+* Quien fomenta un mal hábito en otro no controla hacia dónde se dirigirá.
+? Τίς ἐδίδαξε τὸν λύκον; | Ὁ ποιμήν. | ¿Quién enseñó al lobo? El pastor.
+? Τί ἐδίδαξεν αὐτόν; | Ἁρπάζειν. | ¿Qué le enseñó? A robar.
+@413
+Ἦν τις χαλκεὺς κυνάριον ἔχων. = Había un herrero que tenía un perrito.
+> ἦν τις, fórmula de cuento: «había un».
+Τούτου χαλκεύοντος, τὸ κυνάριον ἐκοιμᾶτο· = Mientras él forjaba, el perrito dormía;
+καὶ οὗ πάλιν ἐσθίοντος, = y cuando él a su vez comía,
+ἐγρηγόρει. = estaba despierto.
+> Genitivos absolutos que contraponen trabajar y comer.
+Οὗτος ἐπέῤῥιψεν ὀστοῦν ταῦτα λαλῶν· = Él le echó un hueso diciendo esto:
+,,ὦ ταλαίπωρον κυνάριον ὑπνῶδες, = «Desdichado perrito dormilón,
+τί σοι ποιήσω ὄκνῳ κατεχομένῳ; = ¿qué voy a hacer contigo, dominado por la pereza?
+ὅτε μὲν γὰρ τὸ ἀκμώνιόν μου προσκρούσω, = Pues cuando golpeo mi yunque,
+ἐπανακλίνεις σεαυτὸν ἐπὶ κραββάτου· = te recuestas en el camastro;
+ὅτε δὲ πάλιν τοὺς ὀδόντας κινήσω, = pero cuando muevo los dientes,
+εὐθὺς ἐγείρῃ καὶ τὴν κέρκον μοι σείεις.“ = al punto te despiertas y me meneas el rabo».
+> κατεχομένῳ concuerda con σοι. ἐγείρῃ: 2.ª persona del presente medio.
+Ὁ μῦθος οὗτος = Esta fábula
+τούς ὑπνώδεις καὶ ἀργώδεις = a los dormilones y holgazanes
+καὶ εἰς ἀλλοτρίων πόνους ἀποβλέποντας ἐλέγχει. = y pendientes del trabajo ajeno censura.
+> Un solo artículo (τούς) agrupa tres cualidades de las mismas personas.
+* Escena doméstica con humor; la moraleja convierte al perrito en retrato del que vive de otros.
+? Πότε ἐκοιμᾶτο τὸ κυνάριον; | Τοῦ χαλκέως χαλκεύοντος. | ¿Cuándo dormía? Mientras el herrero forjaba.
+? Πότε ἐγρηγόρει; | Τοῦ χαλκέως ἐσθίοντος. | ¿Cuándo estaba despierto? Cuando el herrero comía.
+@419
+Χελώνη ἀετοῦ ἐδεῖτο, = Una tortuga rogaba a un águila
+ἵπτασθαι αὐτὴν διδάξαι. = que le enseñara a volar.
+> δέομαι + genitivo de persona + infinitivo.
+Τοῦ δὲ παραινοῦντος, = Aunque él le advertía
+πόῤῥω τοῦτο τῆς φύσεως αὐτῆς εἶναι, = que eso estaba lejos de su naturaleza,
+ἐκείνη μᾶλλον τῇ δεήσει προσέκειτο. = ella insistía más en su ruego.
+> Genitivo absoluto con valor concesivo. πόρρω rige genitivo.
+Λαβών οὖν αὐτὴν τοῖς ὄνυξι = Cogiéndola, pues, con las garras
+καὶ εἰς ὕψος ἀνενεγκών, = y subiéndola a lo alto,
+εἶτʼ ἀφῆκεν. = después la soltó.
+Ἡ δὲ κατὰ πετρῶν πεσοῦσα συνετρίβη. = Ella, cayendo sobre las rocas, se hizo pedazos.
+> ἀφῆκεν, aoristo de ἀφίημι. συνετρίβη, aoristo pasivo.
+Ὁ μῦθος δηλοῖ, ὅτι πολλοὶ ἐν φιλονεικίαις, = La fábula muestra que muchos, por porfiar,
+τῶν φρονιμωτέρων παρακούσαντες, = desoyendo a los más sensatos,
+ἑαυτούς ἔβλαψαν. = se dañan a sí mismos.
+> παρακούω rige genitivo.
+* Conocer los propios límites; compárese con Ícaro.
+? Τί ἐβούλετο ἡ χελώνη; | Ἵπτασθαι. | ¿Qué quería la tortuga? Volar.
+? Τίς ἀφῆκεν αὐτήν; | Ὁ ἀετός. | ¿Quién la soltó? El águila.
+@297
+Μῦς ἀρουραῖος ἀστικῷ γίνεται φίλος μυῒ, = Un ratón de campo se hace amigo de un ratón de ciudad,
+καὶ τὴν φιλίαν πιστούμενος = y para sellar la amistad
+πρῶτος εἰς ἀγρὸν τὸν ἀστικὸν παρελάμβανε, = fue el primero en llevar al de ciudad al campo,
+καὶ ξενίαν αὐτῷ παρετίθει καὶ τράπεζαν, = y le ofrecía hospitalidad y mesa,
+ἃ φέρειν οἶδε τοῖς ἐνοικοῦσιν ἀγρός. = lo que el campo sabe dar a quienes lo habitan.
+> ἀστικῷ … μυΐ están separados: en griego el adjetivo y su nombre pueden distanciarse.
+Ἀμειβόμενος δὲ τὴν ξενίαν ὁ ἀστικὸς = Correspondiendo a la hospitalidad, el de ciudad
+εἰς ἄστυ τὸν ἀρουραῖον ἐκόμιζε, = llevaba a la ciudad al del campo,
+καὶ εἰς ἀνδρὸς εὐπόρου παρελάμβανεν οἶκον. = y lo introducía en casa de un hombre rico.
+> Encaje: εἰς (ἀνδρὸς εὐπόρου) … οἶκον.
+Ὡς δὲ τῶν ὄντων ἤδη προσάπτεσθαι ἤθελον, = Pero cuando ya querían probar lo que había,
+προσιών τις ἀνέκοπτε· = alguien que llegaba los interrumpía;
+καὶ τοσαυτάκις τῆς ἐν τοῖς ὄψοις ἀπηλαύνοντο πείρας, = y tantas veces eran apartados de probar los manjares,
+ὁσάκις ἐπειρῶντο μεταλαμβάνειν. = cuantas intentaban tomar parte.
+> τῶν ὄντων, «las cosas que había». τοσαυτάκις … ὁσάκις, correlativos.
+Καὶ τελευταῖον ὁ ἀρουραῖος„ ἄπειμι“ ἔφη, = Por fin el de campo dijo: «Me voy,
+„τὴν ἐν ἀγροῖς προτιμῶν μετριότητα = prefiriendo la sencillez del campo
+τῆς ἐν ἄστει τρυφῆς.“ = al lujo de la ciudad».
+> προτιμάω + acusativo (lo preferido) + genitivo (lo pospuesto).
+Οὕτως οἱ μέτρια κτώμενοι = Así quienes poseen bienes moderados
+τῶν πλουτούντων εἰσὶν αἱρετώτεροι. = son preferibles a los ricos.
+> Comparativo con genitivo.
+* Tranquilidad frente a abundancia con miedo: un tema que Horacio recreó en latín (Sátiras II, 6).
+? Ποῦ ᾤκει ὁ ἀρουραῖος μῦς; | Ἐν ἀγρῷ. | ¿Dónde vivía el ratón de campo? En el campo.
+? Τί προτιμᾷ; | Τὴν μετριότητα. | ¿Qué prefiere? La sencillez.

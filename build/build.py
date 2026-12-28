@@ -48,6 +48,29 @@ core={i for i,w in enumerate(words) if i<200}
 def hard(f):
     t=[x[2] for p in f['p'] for x in p[0]]
     return len(set(t)-core)+len(t)/8
+# lectura a fondo: los miembros deben reproducir el texto palabra por palabra
+R={}
+for block in (B/'lectura.txt').read_text().split('\n@'):
+    lines=block.lstrip('@').split('\n');units=[];cola=[];com='';qs=[]
+    for l in lines[1:]:
+        if not l.strip(): continue
+        if l[0]=='>': units.append([cola,l[2:]]);cola=[]
+        elif l[0]=='*': com=l[2:]
+        elif l[0]=='?': qs.append([x.strip() for x in l[2:].split('|')])
+        else: g,e=l.split(' = ',1);cola.append([nf(g),e])
+    assert not cola,lines[0]
+    R[lines[0]]=dict(u=units,c=com,q=qs)
+for f in fables:
+    r=R[f['n']];toks=[x for p in f['p'] for x in p[0]];k=0
+    for cola,_ in r['u']:
+        for c in cola:
+            parts=[];last=0
+            for m in WORD.finditer(c[0]):
+                assert k<len(toks) and toks[k][1]==m.group(),(f['n'],m.group(),toks[k][1] if k<len(toks) else None)
+                parts.append([c[0][last:m.start()],k]);k+=1;last=m.end()
+            c[0]=[parts,c[0][last:]]
+    assert k==len(toks),(f['n'],'faltan palabras',k,len(toks))
+    f['r']=r
 fables.sort(key=hard)
 data=json.dumps(dict(w=words,f=fables,total=total),ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
 html=(B/'template.html').read_text().replace('/*FONT*/',(B/'porson.css').read_text()).replace('/*DATA*/null',data)
